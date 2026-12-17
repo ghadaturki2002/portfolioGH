@@ -118,12 +118,12 @@ export default function Certifications() {
 
         {/* certificat Erasmus+ et attestations des entreprises */}
         <h3 className="heading mt-14 text-[1.35rem] text-ink">{t('certs.attestations')}</h3>
-        <ul className="mt-6 grid gap-5 md:grid-cols-3">
+        <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {attestations.map((a, i) => (
             <Reveal as="li" key={a.src} delay={i * 70} className="card overflow-hidden">
               <a href={a.src} target="_blank" rel="noopener noreferrer" className="group block">
                 <span className="relative block aspect-[4/3] border-b bg-surface-2">
-                  <Image src={a.src} alt="" fill sizes="(min-width: 768px) 380px, 100vw" className="object-contain p-3" />
+                  <Image src={a.src} alt="" fill sizes="(min-width: 1024px) 290px, (min-width: 640px) 50vw, 100vw" className="object-contain p-3" />
                 </span>
                 <span className="block p-5">
                   <span className="mono tabular block text-[0.8125rem] text-ink-faint">{a.date[language]}</span>

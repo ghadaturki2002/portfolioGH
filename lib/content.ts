@@ -845,6 +845,7 @@ export const projects: Project[] = fixFr([
       { type: 'image', src: '/phone1.jpg', width: 720, height: 1600, alt: { fr: 'Application de diagnostic : liste des équipements', en: 'Diagnostic app: equipment list' }, caption: { fr: 'Application de diagnostic.', en: 'Diagnostic app.' } },
       { type: 'image', src: '/Phone.jpg', width: 720, height: 1600, alt: { fr: 'Application de diagnostic : fiche d’une alarme', en: 'Diagnostic app: alarm detail' }, caption: { fr: 'Fiche d’une alarme.', en: 'Alarm detail.' } },
       { type: 'image', src: '/phone 4.jpg', width: 720, height: 1600, alt: { fr: 'Application de diagnostic : boutons du contrôleur', en: 'Diagnostic app: controller buttons' }, caption: { fr: 'Boutons du contrôleur.', en: 'Controller buttons.' } },
+      { type: 'image', src: '/attestations/matech-gerant-2023.jpg', width: 1400, height: 1880, alt: { fr: 'Attestation du gérant de MATECH, 7 juin 2023', en: 'Letter from the manager of MATECH, June 7, 2023' }, caption: { fr: 'Attestation du gérant de MATECH (juin 2023).', en: 'Letter from MATECH’s manager (June 2023).' } },
       { type: 'image', src: '/attestations/matech-2023.jpg', width: 1400, height: 1880, alt: { fr: 'Attestation de satisfaction de MATECH, 10 juin 2023', en: 'MATECH satisfaction letter, June 10, 2023' }, caption: { fr: 'Attestation de satisfaction, MATECH (juin 2023).', en: 'Satisfaction letter, MATECH (June 2023).' } },
     ],
   },
@@ -1487,6 +1488,14 @@ export const attestations: Attestation[] = fixFr([
     src: '/attestations/gd-tunisie-2025.jpg',
     width: 1400,
     height: 1870,
+  },
+  {
+    title: { fr: 'Attestation du gérant, projet de fin d’études (binôme)', en: 'Letter from the manager, final project (team of two)' },
+    org: { fr: 'MATECH', en: 'MATECH' },
+    date: { fr: 'Juin 2023', en: 'June 2023' },
+    src: '/attestations/matech-gerant-2023.jpg',
+    width: 1400,
+    height: 1880,
   },
   {
     title: { fr: 'Attestation de satisfaction, simulateur de pannes (binôme)', en: 'Satisfaction letter, fault simulator (team of two)' },

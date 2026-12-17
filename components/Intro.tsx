@@ -1,23 +1,24 @@
 'use client'
 
 /**
- * INTRO (environ 4 s, une seule fois par visiteur ; ?intro dans l'adresse la rejoue).
+ * PAGE DE CHARGEMENT (3 s, à chaque ouverture du site ; un clic ou une touche la passe).
  * Le ciel s'allume, les étoiles du monogramme « GT » se relient comme une
  * constellation, le nom apparaît, une ligne de cote se déroule comme une barre de
  * chargement, puis le voile s'efface sur le ciel étoilé du hero.
  *
  * Tout le minutage est en CSS (globals.css) : l'intro se retire seule, même si le
  * JavaScript ne se charge pas. Le script inline de app/layout.tsx pose
- * data-intro="off" AVANT l'affichage pour les visiteurs qui l'ont déjà vue, pour
- * ?nointro, et en cas de prefers-reduced-motion : aucun flash.
+ * data-intro="off" AVANT l'affichage pour ?nointro et en cas de
+ * prefers-reduced-motion : aucun flash.
  */
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useLanguage } from './LanguageProvider'
 import { identity } from '@/lib/content'
 import { GT_LINES, GT_LINE_DELAYS, GT_NODES, seeded } from './fx/Constellation'
 
-export const INTRO_KEY = 'gt-intro-v2'
-const TOTAL_MS = 4200
+const TOTAL_MS = 3000
+/** les délais du tracé sont écrits pour 4,2 s : on les resserre */
+const K = 0.66
 
 /* étoiles de fond, identiques côté serveur et client */
 const rand = seeded(20261114)
@@ -26,7 +27,7 @@ const SKY = Array.from({ length: 54 }, () => ({
   y: rand() * 600,
   r: 0.5 + rand() * 1.3,
   o: 0.25 + rand() * 0.6,
-  d: Math.round(rand() * 1000),
+  d: Math.round(rand() * 700),
 }))
 
 export default function Intro() {
@@ -55,11 +56,6 @@ export default function Intro() {
       setMounted(false)
       return
     }
-    try {
-      window.localStorage.setItem(INTRO_KEY, '1')
-    } catch {
-      /* stockage indisponible */
-    }
     document.body.style.overflow = 'hidden'
     timers.current.push(
       window.setTimeout(() => {
@@ -84,7 +80,7 @@ export default function Intro() {
   // délai d'apparition de chaque étoile du monogramme = début du premier segment qui la touche
   const nodeDelay = GT_NODES.map((_, i) => {
     const ds = GT_LINES.map(([a, b], k) => (a === i || b === i ? GT_LINE_DELAYS[k] : Infinity))
-    return Math.max(400, Math.min(...ds) - 80)
+    return Math.round(Math.max(400, Math.min(...ds) - 80) * K)
   })
 
   return (
@@ -118,7 +114,7 @@ export default function Intro() {
                 key={i}
                 pathLength={1}
                 className="intro-line"
-                style={{ '--d': `${GT_LINE_DELAYS[i]}ms` } as React.CSSProperties}
+                style={{ '--d': `${Math.round(GT_LINE_DELAYS[i] * K)}ms` } as React.CSSProperties}
                 x1={GT_NODES[a][0]}
                 y1={GT_NODES[a][1]}
                 x2={GT_NODES[b][0]}
@@ -135,13 +131,13 @@ export default function Intro() {
         </svg>
         <p
           className="intro-text mono mt-8 text-[0.95rem] font-medium uppercase tracking-[0.42em]"
-          style={{ '--d': '2350ms' } as React.CSSProperties}
+          style={{ '--d': '1450ms' } as React.CSSProperties}
         >
           {identity.name}
         </p>
         <p
           className="intro-text label mt-3 text-[rgb(167_179_199)]"
-          style={{ '--d': '2550ms' } as React.CSSProperties}
+          style={{ '--d': '1600ms' } as React.CSSProperties}
         >
           {identity.shortRole[language]}
         </p>

@@ -134,6 +134,8 @@ const ui: Record<Lang, Record<string, string>> = {
 
     'engagements.kicker': 'International',
     'engagements.title': 'Expériences internationales et engagements',
+    'engagements.press': 'Dans la presse',
+    'engagements.read': 'Lire l’article',
 
     'contact.kicker': 'Contact',
     'contact.title': 'Parlons de votre projet.',
@@ -272,6 +274,8 @@ const ui: Record<Lang, Record<string, string>> = {
 
     'engagements.kicker': 'International',
     'engagements.title': 'International experience and commitments',
+    'engagements.press': 'In the press',
+    'engagements.read': 'Read the article (in French)',
 
     'contact.kicker': 'Contact',
     'contact.title': 'Let’s talk about your project.',

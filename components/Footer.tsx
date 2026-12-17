@@ -2,12 +2,11 @@
 
 /**
  * Pied de page en cartouche de plan : nom, rubrique, échelle, révision.
- * « Rejouer l'intro » efface le témoin d'intro et recharge en haut de page.
+ * « Rejouer l'intro » recharge la page en haut de page.
  */
 import { ArrowUp, Linkedin, Mail } from 'lucide-react'
 import { useLanguage } from './LanguageProvider'
 import { identity } from '@/lib/content'
-import { INTRO_KEY } from './Intro'
 
 const NAV = ['about', 'projects', 'experience', 'skills', 'certifications', 'education', 'contact'] as const
 
@@ -16,11 +15,6 @@ export default function Footer() {
   const year = new Date().getFullYear()
 
   const replay = () => {
-    try {
-      window.localStorage.removeItem(INTRO_KEY)
-    } catch {
-      /* ignore */
-    }
     window.location.href = window.location.pathname
   }
 

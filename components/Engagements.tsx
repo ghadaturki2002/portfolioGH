@@ -5,7 +5,7 @@
  * İzmit) et engagements associatifs, fidèles au CV.
  */
 import Image from 'next/image'
-import { Download, Globe2 } from 'lucide-react'
+import { ArrowUpRight, Download, Globe2, Newspaper } from 'lucide-react'
 import { useLanguage } from './LanguageProvider'
 import { engagements } from '@/lib/content'
 import { Reveal, SectionHeader } from './ui/kit'
@@ -22,7 +22,7 @@ export default function Engagements() {
               as="li"
               key={e.title.en}
               delay={(i % 2) * 70}
-              className={`card flex flex-col p-6 ${e.international ? 'border-hairline-strong' : ''} ${e.gallery ? 'md:col-span-2' : ''}`}
+              className={`card flex flex-col p-6 ${e.international ? 'border-hairline-strong' : ''} ${e.gallery || e.press ? 'md:col-span-2' : ''}`}
             >
               <div className="flex items-center justify-between gap-3">
                 <p className="mono tabular text-[0.875rem] text-ink-soft">{e.period[language]}</p>
@@ -57,6 +57,27 @@ export default function Engagements() {
                     </li>
                   ))}
                 </ul>
+              )}
+              {e.press && (
+                <a
+                  href={e.press.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group mt-6 block rounded-md border border-hairline-strong bg-surface-2/60 p-5 transition-colors hover:border-ink-soft"
+                >
+                  <span className="label flex flex-wrap items-center gap-x-3 gap-y-1 text-accent">
+                    <Newspaper className="h-4 w-4" aria-hidden="true" />
+                    {t('engagements.press')}
+                    <span className="text-ink-faint">{e.press.outlet[language]}</span>
+                  </span>
+                  <span className="heading mt-4 block text-[1.25rem] text-ink">{e.press.quote[language]}</span>
+                  <span className="mt-1 block text-[0.9rem] text-ink-soft">{e.press.note[language]}</span>
+                  <span lang="fr" className="mt-4 block leading-relaxed text-ink-soft">{e.press.title}</span>
+                  <span className="mt-4 inline-flex items-center gap-1.5 text-[0.9rem] font-semibold text-accent group-hover:underline group-hover:underline-offset-4">
+                    {t('engagements.read')}
+                    <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                </a>
               )}
               {e.file && (
                 <a

@@ -114,7 +114,7 @@ export default function Hero() {
             <dl aria-hidden="true" className="cartouche label mt-4 grid-cols-2 text-ink-faint">
               <div>
                 <dt>Ghada Turki</dt>
-                <dd className="mt-1 text-ink-soft">{identity.shortRole[language].split(' · ')[1]}</dd>
+                <dd className="mt-1 text-ink-soft">{identity.shortRole[language].split(/\s·\s/)[1]}</dd>
               </div>
               <div>
                 <dt>ESPRIT</dt>

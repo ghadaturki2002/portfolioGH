@@ -339,7 +339,7 @@ html {
   --intro-delay: 0ms;
 }
 html[data-intro='on'] {
-  --intro-delay: 3400ms;
+  --intro-delay: 2450ms;
 }
 @keyframes rise {
   from {
@@ -369,8 +369,8 @@ html[data-intro='on'] {
 }
 
 /* ------------------------------------------------------------------
-   INTRO — constellation « GT », environ 4 s au total, une seule fois par
-   visiteur. Entièrement en CSS : elle se retire seule, même sans JS.
+   PAGE DE CHARGEMENT — constellation « GT », 3 s au total, à chaque
+   ouverture. Entièrement en CSS : elle se retire seule, même sans JS.
    ------------------------------------------------------------------ */
 .intro {
   position: fixed;
@@ -380,7 +380,7 @@ html[data-intro='on'] {
   place-items: center;
   background: rgb(7 11 20);
   color: rgb(238 242 248);
-  animation: intro-out 600ms ease 3600ms forwards;
+  animation: intro-out 450ms ease 2550ms forwards;
 }
 html[data-intro='off'] .intro {
   display: none;
@@ -396,7 +396,7 @@ html[data-intro='off'] .intro {
 }
 .intro-star {
   opacity: 0;
-  animation: star-in 1000ms ease forwards;
+  animation: star-in 800ms ease forwards;
   animation-delay: var(--d, 0ms);
 }
 @keyframes star-in {
@@ -430,7 +430,7 @@ html[data-intro='off'] .intro {
 .intro-line {
   stroke-dasharray: 1;
   stroke-dashoffset: 1;
-  animation: draw 700ms ease-out forwards;
+  animation: draw 500ms ease-out forwards;
   animation-delay: var(--d, 0ms);
 }
 @keyframes draw {
@@ -445,11 +445,11 @@ html[data-intro='off'] .intro {
 }
 .intro-cote {
   opacity: 0;
-  animation: fade 300ms ease 2700ms forwards;
+  animation: fade 300ms ease 500ms forwards;
 }
 .intro-cote-line {
   transform: scaleX(0);
-  animation: grow 850ms var(--ease-out) 2750ms forwards;
+  animation: grow 1850ms cubic-bezier(0.4, 0, 0.3, 1) 600ms forwards;
 }
 @keyframes grow {
   to {

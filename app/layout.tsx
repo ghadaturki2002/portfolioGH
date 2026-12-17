@@ -94,10 +94,10 @@ export const viewport: Viewport = {
 
 /*
  * Exécuté AVANT le premier affichage : thème mémorisé (nuit par défaut), langue,
- * et intro déjà vue / ?nointro / mouvement réduit → data-intro="off" ; ?intro force
- * l'intro (sauf mouvement réduit). Aucun flash.
+ * et page de chargement coupée pour ?nointro ou mouvement réduit
+ * (data-intro="off"). Aucun flash.
  */
-const BOOT = `(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'){d.classList.remove('dark');d.style.colorScheme='light'}else{d.classList.add('dark');d.style.colorScheme='dark'}var l=localStorage.getItem('language');if(l==='en'){d.lang='en'}var seen=localStorage.getItem('gt-intro-v2')==='1';var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;var q=/[?&]nointro\\b/.test(location.search);var f=/[?&]intro\\b/.test(location.search);d.setAttribute('data-intro',(q||rm)?'off':(f||!seen)?'on':'off')}catch(e){d.setAttribute('data-intro','off')}})();`
+const BOOT = `(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'){d.classList.remove('dark');d.style.colorScheme='light'}else{d.classList.add('dark');d.style.colorScheme='dark'}var l=localStorage.getItem('language');if(l==='en'){d.lang='en'}var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;var q=/[?&]nointro(?=&|$)/.test(location.search);d.setAttribute('data-intro',(q||rm)?'off':'on')}catch(e){d.setAttribute('data-intro','off')}})();`
 
 const personLd = {
   '@context': 'https://schema.org',

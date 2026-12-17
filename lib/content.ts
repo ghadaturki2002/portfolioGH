@@ -1626,6 +1626,8 @@ export interface Engagement {
   country?: string
   international?: boolean
   file?: { href: string; label: L }
+  /** article de presse ; la carte prend alors toute la largeur */
+  press?: { href: string; outlet: L; title: string; quote: L; note: L }
   /** photos ; la carte prend alors toute la largeur */
   gallery?: { src: string; alt: L }[]
 }
@@ -1686,8 +1688,15 @@ export const engagements: Engagement[] = fixFr([
     org: { fr: 'Hammamet, Tunisie', en: 'Hammamet, Tunisia' },
     period: { fr: '2017 – 2021', en: '2017 – 2021' },
     description: {
-      fr: 'Participation à des actions de préservation des écosystèmes marins et terrestres.',
-      en: 'Participation in actions to preserve marine and terrestrial ecosystems.',
+      fr: 'Participation à des actions de préservation des écosystèmes marins et terrestres, puis au 30ᵉ chantier de bénévoles de l’AERE au lycée Atef Chaieb de Hammamet (2022).',
+      en: 'Participation in actions to preserve marine and terrestrial ecosystems, then in the association’s 30th volunteer work camp at the Atef Chaieb high school in Hammamet (2022).',
+    },
+    press: {
+      href: 'https://letemps.news/2022/09/09/les-jeunes-benevoles-de-hammamet-a-loeuvre-des-gestes-simples-au-quotidien-pourraient-tout-changer/',
+      outlet: { fr: 'Le Temps News · 9 septembre 2022', en: 'Le Temps News · September 9, 2022' },
+      title: 'Les jeunes bénévoles de Hammamet à l’œuvre : « Des gestes simples au quotidien pourraient tout changer »',
+      quote: { fr: '« C’était passionnant comme action »', en: '“It was a fascinating initiative”' },
+      note: { fr: 'Ghada Turki, citée dans l’article', en: 'Ghada Turki, quoted in the article (translated from French)' },
     },
   },
 ] as Engagement[])

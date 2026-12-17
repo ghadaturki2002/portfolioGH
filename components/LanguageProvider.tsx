@@ -124,6 +124,7 @@ const ui: Record<Lang, Record<string, string>> = {
     'certs.professional': 'Niveau Professional',
     'certs.download': 'Télécharger le certificat',
     'certs.pdf': 'PDF',
+    'certs.attestations': 'Attestations et certificat Erasmus+',
 
     'education.kicker': 'Formation',
     'education.title': 'Formation',
@@ -258,6 +259,7 @@ const ui: Record<Lang, Record<string, string>> = {
     'certs.professional': 'Professional level',
     'certs.download': 'Download the certificate',
     'certs.pdf': 'PDF',
+    'certs.attestations': 'Letters of satisfaction and Erasmus+ certificate',
 
     'education.kicker': 'Education',
     'education.title': 'Education',

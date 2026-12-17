@@ -2,7 +2,7 @@
 
 /**
  * 06 · FORMATION — les trois diplômes du CV, avec leurs distinctions
- * (ESPRIT : 2e de la classe sur tout le cursus ; ISTIC : meilleure note de PFE, 19/20).
+ * (ESPRIT : mention Excellent au PFE et 2e de la classe ; ISTIC : meilleure note de PFE).
  */
 import { GraduationCap } from 'lucide-react'
 import { useLanguage } from './LanguageProvider'
@@ -40,7 +40,12 @@ export default function Education() {
                 <span className="font-semibold text-ink">{e.schoolShort}</span>, {e.school[language]}
               </p>
               {e.distinction && (
-                <p className="mt-auto pt-6">
+                <p className="mt-auto flex flex-wrap gap-2 pt-6">
+                  {e.mention && (
+                    <span className="inline-flex items-center rounded border border-accent/50 bg-accent-fill/10 px-3 py-1.5 text-[0.875rem] font-medium text-accent">
+                      {e.mention[language]}
+                    </span>
+                  )}
                   <span className="inline-flex items-center gap-2 rounded border border-accent/50 bg-accent-fill/10 px-3 py-1.5 text-[0.875rem] font-medium text-accent">
                     <Ordinal text={e.distinction[language]} />
                   </span>

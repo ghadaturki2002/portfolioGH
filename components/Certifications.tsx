@@ -5,9 +5,10 @@
  * les deux « Professional » SOLIDWORKS sont mis en avant. Chaque ligne télécharge
  * le PDF du certificat.
  */
+import Image from 'next/image'
 import { Award, Download } from 'lucide-react'
 import { useLanguage } from './LanguageProvider'
-import { certificationGroups, certifications, type Certification } from '@/lib/content'
+import { attestations, certificationGroups, certifications, type Certification } from '@/lib/content'
 import { Reveal, SectionHeader } from './ui/kit'
 
 function Row({ c }: { c: Certification }) {
@@ -114,6 +115,25 @@ export default function Certifications() {
             })}
           </div>
         </div>
+
+        {/* certificat Erasmus+ et attestations des entreprises */}
+        <h3 className="heading mt-14 text-[1.35rem] text-ink">{t('certs.attestations')}</h3>
+        <ul className="mt-6 grid gap-5 md:grid-cols-3">
+          {attestations.map((a, i) => (
+            <Reveal as="li" key={a.src} delay={i * 70} className="card overflow-hidden">
+              <a href={a.src} target="_blank" rel="noopener noreferrer" className="group block">
+                <span className="relative block aspect-[4/3] border-b bg-surface-2">
+                  <Image src={a.src} alt="" fill sizes="(min-width: 768px) 380px, 100vw" className="object-contain p-3" />
+                </span>
+                <span className="block p-5">
+                  <span className="mono tabular block text-[0.8125rem] text-ink-faint">{a.date[language]}</span>
+                  <span className="mt-2 block font-semibold text-ink group-hover:underline group-hover:underline-offset-4">{a.title[language]}</span>
+                  <span className="mt-1 block text-[0.9rem] text-ink-soft">{a.org[language]}</span>
+                </span>
+              </a>
+            </Reveal>
+          ))}
+        </ul>
       </div>
     </section>
   )

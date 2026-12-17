@@ -115,11 +115,11 @@ export const pitch = fixFr({
   answer: { fr: 'Elle est devant vous.', en: 'You’re looking at her.' } as L,
   proofs: [
     {
-      figure: { fr: '19/20', en: '19/20' },
-      title: { fr: 'Meilleure note de projet de fin d’études', en: 'Best final-year project grade' },
+      figure: { fr: 'Excellent', en: 'Excellent' },
+      title: { fr: 'Mention du projet de fin d’études, ESPRIT 2026', en: 'Final-year project distinction, ESPRIT 2026' },
       detail: {
-        fr: 'Mastère professionnel en mécatronique à l’ISTIC (2023 – 2025).',
-        en: 'Professional Master’s in Mechatronics at ISTIC (2023 – 2025).',
+        fr: 'Diplôme d’ingénieur en génie électromécanique, spécialité mécatronique. Projet soutenu en novembre 2026.',
+        en: 'Engineering degree in electromechanical engineering, mechatronics specialization. Project defended in November 2026.',
       },
     },
     {
@@ -155,12 +155,12 @@ export const pitch = fixFr({
 export const about = fixFr({
   paragraphs: {
     fr: [
-      'Je suis ingénieure en génie électromécanique, diplômée d’ESPRIT avec la spécialité mécatronique (2024 – 2026). Auparavant, j’ai obtenu à l’ISTIC un Mastère professionnel en mécatronique, avec la meilleure note de projet de fin d’études : 19/20.',
+      'Je suis ingénieure en génie électromécanique, diplômée d’ESPRIT avec la spécialité mécatronique (2024 – 2026). J’y ai soutenu mon projet de fin d’études avec la mention Excellent. Auparavant, j’ai obtenu à l’ISTIC un Mastère professionnel en mécatronique.',
       'Mon domaine, c’est la jonction entre la mécanique, l’électronique et le logiciel. Je modélise sous SolidWorks et CATIA V5, je programme aussi bien des cartes ESP32 ou STM32 que des automates Siemens, et j’entraîne des modèles d’IA en Python. Mon projet de fin d’études chez TUNIAOS réunit tout cela : un jumeau numérique qui associe IA, IoT et réalité augmentée au service de la maintenance prédictive.',
       'J’ai aussi appris à travailler en équipe multiculturelle, en France lors de l’Erasmus+ Glocal Leadership Summer School de l’Université Côte d’Azur (2026), et en Türkiye comme volontaire AIESEC (2023).',
     ],
     en: [
-      'I am an electromechanical engineer, graduated from ESPRIT with a specialization in mechatronics (2024 – 2026). Before that, I earned a Professional Master’s in Mechatronics at ISTIC, with the best final-year project grade: 19/20.',
+      'I am an electromechanical engineer, graduated from ESPRIT with a specialization in mechatronics (2024 – 2026). I defended my final-year project there with the mention Excellent. Before that, I earned a Professional Master’s in Mechatronics at ISTIC.',
       'My field is where mechanics, electronics and software meet. I model in SolidWorks and CATIA V5, program ESP32 or STM32 boards as well as Siemens PLCs, and train AI models in Python. My final-year project at TUNIAOS brings all of this together: a digital twin that combines AI, IoT and augmented reality for predictive maintenance.',
       'I have also learned to work in multicultural teams, in France at the Erasmus+ Glocal Leadership Summer School of Université Côte d’Azur (2026), and in Türkiye as an AIESEC volunteer (2023).',
     ],
@@ -320,16 +320,16 @@ export const experiences: Experience[] = fixFr([
     company: 'CSM-GIAS',
     kind: { fr: 'Stage de technicien – Licence', en: 'Technician Internship – Bachelor’s Degree' },
     title: {
-      fr: 'Conception et prototypage d’un système automatisé de placement de récipients sur convoyeur',
-      en: 'Design and prototyping of an automated system for placing containers on a conveyor',
+      fr: 'Conception d’un système automatisé de placement de récipients sur convoyeur',
+      en: 'Design of an automated system for placing containers on a conveyor',
     },
     place: { fr: 'CSM-GIAS – Bouargoub, Tunisie', en: 'CSM-GIAS – Bouargoub, Tunisia' },
     period: { fr: 'Janvier 2022 – Février 2022', en: 'January 2022 – February 2022' },
     start: '2022-01',
     end: '2022-02',
     bullets: {
-      fr: ['Conçu sous SolidWorks et prototypé avec Arduino un système de placement automatique de récipients sur un convoyeur Trepko.'],
-      en: ['Designed in SolidWorks and prototyped with Arduino a system for automatically placing containers on a Trepko conveyor.'],
+      fr: ['Étude de conception : système de placement automatique de récipients sur un convoyeur Trepko, dessiné sous SolidWorks, avec un programme de détection par capteur à ultrasons (Arduino).'],
+      en: ['Design study: a system for automatically placing containers on a Trepko conveyor, modeled in SolidWorks, with an ultrasonic-sensor detection program (Arduino).'],
     },
     disciplines: ['mech', 'elec'],
     tech: ['SolidWorks', 'Arduino'],
@@ -544,6 +544,8 @@ export const projects: Project[] = fixFr([
           { src: '/media/tuniaos-application-ra.en.vtt', ...track('en', 'English', 'subtitles') },
         ],
       },
+      { type: 'image', src: '/conception/tuniaos-boitier-3d.jpg', width: 688, height: 616, alt: { fr: 'Modèle 3D du boîtier de commande', en: '3D model of the control box' }, caption: { fr: 'Boîtier de commande : conception sous SolidWorks.', en: 'Control box: design in SolidWorks.' } },
+      { type: 'image', src: '/conception/tuniaos-boitier-reel.jpg', width: 577, height: 433, alt: { fr: 'Boîtier de commande réalisé, avec ses potentiomètres et son interrupteur', en: 'Finished control box with its potentiometers and switch' }, caption: { fr: 'Boîtier de commande réalisé.', en: 'Finished control box.' } },
     ],
   },
   {
@@ -651,6 +653,9 @@ export const projects: Project[] = fixFr([
         },
         caption: { fr: 'Préparation du modèle 3D dans Blender.', en: 'Preparing the 3D model in Blender.' },
       },
+      { type: 'image', src: '/conception/matech-armoire-3d.jpg', width: 822, height: 661, alt: { fr: 'Modèle 3D de l’armoire du banc didactique', en: '3D model of the teaching bench cabinet' }, caption: { fr: 'Armoire du banc didactique : modèle 3D sous SolidWorks.', en: 'Teaching bench cabinet: 3D model in SolidWorks.' } },
+      { type: 'image', src: '/conception/matech-armoire-plan.jpg', width: 1241, height: 1754, alt: { fr: 'Mise en plan cotée de l’armoire, avec ses vues et son cartouche', en: 'Dimensioned drawing of the cabinet with its views and title block' }, caption: { fr: 'Armoire du banc didactique : mise en plan cotée.', en: 'Teaching bench cabinet: dimensioned drawing.' } },
+      { type: 'image', src: '/conception/matech-groupe-pieces.jpg', width: 775, height: 627, alt: { fr: 'Groupe électrogène dans SolidWorks, avec la batterie, les pistons et le ventilateur', en: 'Generator set in SolidWorks, with the battery, pistons and fan' }, caption: { fr: 'Modèle du fabricant complété sous SolidWorks : batterie, pistons et ventilateur.', en: 'Manufacturer’s model completed in SolidWorks: battery, pistons and fan.' } },
     ],
   },
   {
@@ -778,11 +783,14 @@ export const projects: Project[] = fixFr([
     },
     media: [
       { type: 'image', src: '/GD12.png', width: 681, height: 513, alt: { fr: 'Prototype du poste de comptage : capteur sur rail, carte Arduino et ordinateur portable', en: 'Counting station prototype: sensor on a rail, Arduino board and laptop' }, caption: { fr: 'Prototype du poste de comptage.', en: 'Counting station prototype.' } },
+      { type: 'image', src: '/conception/gd-poste-finition.jpg', width: 1500, height: 844, alt: { fr: 'Modèle 3D du poste de finition, sous plusieurs angles', en: '3D model of the finishing workstation from several angles' }, caption: { fr: 'Poste de finition : conception sous SolidWorks.', en: 'Finishing workstation: design in SolidWorks.' } },
+      { type: 'image', src: '/conception/gd-tunnel.jpg', width: 1474, height: 794, alt: { fr: 'Modèle 3D du tunnel qui guide les câbles', en: '3D model of the tunnel that guides the cables' }, caption: { fr: 'Tunnel de guidage des câbles sous SolidWorks.', en: 'Cable-guiding tunnel in SolidWorks.' } },
       { type: 'image', src: '/gd4.png', width: 936, height: 566, alt: { fr: 'Tableau de bord de suivi des câbles et des opérations, avec export Excel', en: 'Cable and operation tracking dashboard with Excel export' }, caption: { fr: 'Tableau de bord et export Excel.', en: 'Dashboard and Excel export.' } },
       { type: 'image', src: '/gd.png', width: 732, height: 637, alt: { fr: 'Menu de l’application de gestion de production', en: 'Production management app menu' }, caption: { fr: 'Menu principal.', en: 'Main menu.' } },
-      { type: 'image', src: '/gd6.png', width: 608, height: 511, alt: { fr: 'Écran de début de shift', en: 'Shift start screen' }, caption: { fr: 'Début de shift.', en: 'Shift start.' } },
-      { type: 'image', src: '/gd11.png', width: 605, height: 340, alt: { fr: 'Écran de fin de shift avec la quantité produite', en: 'Shift end screen with the quantity produced' }, caption: { fr: 'Fin de shift.', en: 'Shift end.' } },
+      { type: 'image', src: '/gd5.png', width: 752, height: 592, alt: { fr: 'Écran de début de shift', en: 'Shift start screen' }, caption: { fr: 'Début de shift.', en: 'Shift start.' } },
+      { type: 'image', src: '/gd6.png', width: 608, height: 511, alt: { fr: 'Écran de fin de shift avec la quantité produite', en: 'Shift end screen with the quantity produced' }, caption: { fr: 'Fin de shift.', en: 'Shift end.' } },
       { type: 'image', src: '/gd3.png', width: 622, height: 238, alt: { fr: 'Génération d’un QR code d’opération', en: 'Generating an operation QR code' }, caption: { fr: 'QR code d’opération.', en: 'Operation QR code.' } },
+      { type: 'image', src: '/attestations/gd-tunisie-2025.jpg', width: 1400, height: 1870, alt: { fr: 'Attestation de satisfaction de GD Tunisie, 31 août 2025', en: 'GD Tunisie satisfaction letter, August 31, 2025' }, caption: { fr: 'Attestation de satisfaction, GD Tunisie (août 2025).', en: 'Satisfaction letter, GD Tunisie (August 2025).' } },
     ],
   },
   {
@@ -837,6 +845,7 @@ export const projects: Project[] = fixFr([
       { type: 'image', src: '/phone1.jpg', width: 720, height: 1600, alt: { fr: 'Application de diagnostic : liste des équipements', en: 'Diagnostic app: equipment list' }, caption: { fr: 'Application de diagnostic.', en: 'Diagnostic app.' } },
       { type: 'image', src: '/Phone.jpg', width: 720, height: 1600, alt: { fr: 'Application de diagnostic : fiche d’une alarme', en: 'Diagnostic app: alarm detail' }, caption: { fr: 'Fiche d’une alarme.', en: 'Alarm detail.' } },
       { type: 'image', src: '/phone 4.jpg', width: 720, height: 1600, alt: { fr: 'Application de diagnostic : boutons du contrôleur', en: 'Diagnostic app: controller buttons' }, caption: { fr: 'Boutons du contrôleur.', en: 'Controller buttons.' } },
+      { type: 'image', src: '/attestations/matech-2023.jpg', width: 1400, height: 1880, alt: { fr: 'Attestation de satisfaction de MATECH, 10 juin 2023', en: 'MATECH satisfaction letter, June 10, 2023' }, caption: { fr: 'Attestation de satisfaction, MATECH (juin 2023).', en: 'Satisfaction letter, MATECH (June 2023).' } },
     ],
   },
   {
@@ -847,11 +856,35 @@ export const projects: Project[] = fixFr([
     period: { fr: 'Janvier – Février 2022', en: 'January – February 2022' },
     title: { fr: 'Placement automatique de récipients sur convoyeur', en: 'Automatic container placement on a conveyor' },
     summary: {
-      fr: 'Conçu sous SolidWorks et prototypé avec Arduino : un système qui place automatiquement les récipients sur un convoyeur Trepko.',
-      en: 'Designed in SolidWorks and prototyped with Arduino: a system that automatically places containers on a Trepko conveyor.',
+      fr: 'Étude de conception sous SolidWorks : un système qui place automatiquement les récipients sur un convoyeur Trepko.',
+      en: 'Design study in SolidWorks: a system that automatically places containers on a Trepko conveyor.',
     },
-    tech: ['SolidWorks', 'Arduino'],
-    schematic: 'conveyor',
+    tech: ['SolidWorks', 'Arduino', 'Analyse fonctionnelle'],
+    thumb: '/conception/csm-gias-systeme.jpg',
+    thumbAlt: { fr: 'Modèle SolidWorks du système de placement sur convoyeur', en: 'SolidWorks model of the conveyor placement system' },
+    context: {
+      fr: 'Sur une remplisseuse Trepko, un opérateur posait les seaux à la main sur le tapis.',
+      en: 'On a Trepko filling machine, a worker placed the buckets on the belt by hand.',
+    },
+    work: {
+      fr: [
+        'Analyse fonctionnelle du besoin et comparaison des solutions.',
+        'Conception du système sous SolidWorks.',
+        'Programme de détection du seau par capteur à ultrasons (Arduino).',
+      ],
+      en: [
+        'Functional analysis of the need and comparison of solutions.',
+        'System design in SolidWorks.',
+        'Bucket detection program with an ultrasonic sensor (Arduino).',
+      ],
+    },
+    results: {
+      fr: ['Étude de conception complète, sans prototype.'],
+      en: ['Complete design study, no prototype.'],
+    },
+    media: [
+      { type: 'image', src: '/conception/csm-gias-systeme.jpg', width: 736, height: 683, alt: { fr: 'Modèle 3D du système de placement des seaux au-dessus du convoyeur', en: '3D model of the bucket placement system above the conveyor' }, caption: { fr: 'Conception du système sous SolidWorks.', en: 'System design in SolidWorks.' } },
+    ],
   },
   {
     id: 'mes',
@@ -1429,6 +1462,42 @@ export const certifications: Certification[] = [
   { name: 'Applications of AI for Predictive Maintenance', fullName: 'NVIDIA · Applications of AI for Predictive Maintenance', issuer: 'NVIDIA', group: 'nvidia', level: 'competency', date: '23.10.2025', file: '/Certificate Applications of AI for Predictive Maintenance.pdf' },
 ]
 
+/** Attestations et certificat de participation (photos des originaux) */
+export interface Attestation {
+  title: L
+  org: L
+  date: L
+  src: string
+  width: number
+  height: number
+}
+export const attestations: Attestation[] = fixFr([
+  {
+    title: { fr: 'Certificat Erasmus+ Glocal Leadership Summer School', en: 'Erasmus+ Glocal Leadership Summer School certificate' },
+    org: { fr: 'Université Côte d’Azur, Nice · 3 ECTS', en: 'Université Côte d’Azur, Nice · 3 ECTS' },
+    date: { fr: 'Juillet 2026', en: 'July 2026' },
+    src: '/attestations/erasmus-glocal-leadership-2026.jpg',
+    width: 2000,
+    height: 1400,
+  },
+  {
+    title: { fr: 'Attestation de satisfaction, stage d’ingénieur', en: 'Satisfaction letter, engineering internship' },
+    org: { fr: 'GD Tunisie', en: 'GD Tunisie' },
+    date: { fr: 'Août 2025', en: 'August 2025' },
+    src: '/attestations/gd-tunisie-2025.jpg',
+    width: 1400,
+    height: 1870,
+  },
+  {
+    title: { fr: 'Attestation de satisfaction, simulateur de pannes (binôme)', en: 'Satisfaction letter, fault simulator (team of two)' },
+    org: { fr: 'MATECH', en: 'MATECH' },
+    date: { fr: 'Juin 2023', en: 'June 2023' },
+    src: '/attestations/matech-2023.jpg',
+    width: 1400,
+    height: 1880,
+  },
+])
+
 export const certificationGroups: { id: Certification['group']; name: string; detail: L }[] = fixFr([
   {
     id: 'solidworks' as const,
@@ -1456,6 +1525,8 @@ export interface Education {
   schoolShort: string
   period: string
   distinction?: L
+  /** mention de soutenance, affichée avant la distinction */
+  mention?: L
 }
 
 export const education: Education[] = fixFr([
@@ -1470,6 +1541,10 @@ export const education: Education[] = fixFr([
     },
     schoolShort: 'ESPRIT',
     period: '2024 – 2026',
+    mention: {
+      fr: 'Projet de fin d’études : mention Excellent (novembre 2026)',
+      en: 'Final-year project: mention Excellent (November 2026)',
+    },
     distinction: {
       fr: '2e de ma classe pendant toutes mes études',
       en: '2nd in my class throughout my studies',
@@ -1514,19 +1589,36 @@ export interface Engagement {
   country?: string
   international?: boolean
   file?: { href: string; label: L }
+  /** photos ; la carte prend alors toute la largeur */
+  gallery?: { src: string; alt: L }[]
 }
 
 export const engagements: Engagement[] = fixFr([
   {
     title: { fr: 'ERASMUS+ Glocal Leadership Summer School Program', en: 'ERASMUS+ Glocal Leadership Summer School Program' },
     org: { fr: 'Université Côte d’Azur – Nice, France', en: 'Université Côte d’Azur – Nice, France' },
-    period: { fr: 'Juillet 2026', en: 'July 2026' },
+    period: { fr: '6 – 24 juillet 2026', en: 'July 6 – 24, 2026' },
     description: {
-      fr: 'Ateliers de leadership et travail en équipes multiculturelles sur des enjeux liés à l’énergie, à l’eau et au développement durable.',
-      en: 'Leadership workshops and multicultural teamwork on issues related to energy, water and sustainable development.',
+      fr: 'Ateliers de leadership et travail en équipes multiculturelles sur des enjeux liés à l’énergie, à l’eau et au développement durable. Visite de la station de traitement des eaux Haliotis 2 et scénario futur imaginé en équipe pour la ville de Tijuana.',
+      en: 'Leadership workshops and multicultural teamwork on issues related to energy, water and sustainable development. Visit to the Haliotis 2 water treatment plant and a future scenario imagined as a team for the city of Tijuana.',
     },
     country: 'FR',
     international: true,
+    file: { href: '/attestations/erasmus-glocal-leadership-2026.jpg', label: { fr: 'Certificat Erasmus+ (3 ECTS)', en: 'Erasmus+ certificate (3 ECTS)' } },
+    gallery: [
+      { src: '/erasmus/nice-01.jpg', alt: { fr: 'Ghada en casque et gilet de visite à la station Haliotis 2', en: 'Ghada in a helmet and visitor vest at the Haliotis 2 plant' } },
+      { src: '/erasmus/nice-02.jpg', alt: { fr: 'Visite de la station de traitement des eaux Haliotis 2', en: 'Visit to the Haliotis 2 water treatment plant' } },
+      { src: '/erasmus/nice-03.jpg', alt: { fr: 'Travail en équipe dans un amphithéâtre', en: 'Teamwork in a lecture hall' } },
+      { src: '/erasmus/nice-04.jpg', alt: { fr: 'Atelier de groupe autour d’une grande table', en: 'Group workshop around a large table' } },
+      { src: '/erasmus/nice-05.jpg', alt: { fr: 'Atelier de groupe avec un intervenant', en: 'Group workshop with a facilitator' } },
+      { src: '/erasmus/nice-09.jpg', alt: { fr: 'Ghada avec des participants du programme', en: 'Ghada with participants in the program' } },
+      { src: '/erasmus/nice-11.jpg', alt: { fr: 'Scénario futur dessiné pour la ville de Tijuana', en: 'Future scenario drawn for the city of Tijuana' } },
+      { src: '/erasmus/nice-12.jpg', alt: { fr: 'Présentation sur l’exploration des tendances', en: 'Presentation on exploring trends' } },
+      { src: '/erasmus/nice-06.jpg', alt: { fr: 'Atelier mécanique : voiture et servantes d’outils', en: 'Mechanical workshop: car and tool trolleys' } },
+      { src: '/erasmus/nice-07.jpg', alt: { fr: 'Atelier mécanique : moteurs sur châssis', en: 'Mechanical workshop: engines on frames' } },
+      { src: '/erasmus/nice-08.jpg', alt: { fr: 'Atelier mécanique : motos sur tables élévatrices', en: 'Mechanical workshop: motorcycles on lift tables' } },
+      { src: '/erasmus/nice-10.jpg', alt: { fr: 'Atelier mécanique : vue d’ensemble', en: 'Mechanical workshop: overview' } },
+    ],
   },
   {
     title: { fr: 'AIESEC Global Volunteer, projet Youth 4 Impact', en: 'AIESEC Global Volunteer, Youth 4 Impact project' },

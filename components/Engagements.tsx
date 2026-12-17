@@ -4,6 +4,7 @@
  * 07 · INTERNATIONAL — expériences internationales (Erasmus+ à Nice, AIESEC à
  * İzmit) et engagements associatifs, fidèles au CV.
  */
+import Image from 'next/image'
 import { Download, Globe2 } from 'lucide-react'
 import { useLanguage } from './LanguageProvider'
 import { engagements } from '@/lib/content'
@@ -21,7 +22,7 @@ export default function Engagements() {
               as="li"
               key={e.title.en}
               delay={(i % 2) * 70}
-              className={`card flex flex-col p-6 ${e.international ? 'border-hairline-strong' : ''}`}
+              className={`card flex flex-col p-6 ${e.international ? 'border-hairline-strong' : ''} ${e.gallery ? 'md:col-span-2' : ''}`}
             >
               <div className="flex items-center justify-between gap-3">
                 <p className="mono tabular text-[0.875rem] text-ink-soft">{e.period[language]}</p>
@@ -35,6 +36,28 @@ export default function Engagements() {
               <h3 className="heading mt-4 text-[1.15rem] text-ink">{e.title[language]}</h3>
               <p className="mt-1 text-[0.95rem] font-medium text-ink-soft">{e.org[language]}</p>
               <p className="mt-3 leading-relaxed text-ink">{e.description[language]}</p>
+              {e.gallery && (
+                <ul className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+                  {e.gallery.map((g) => (
+                    <li key={g.src}>
+                      <a
+                        href={g.src}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group relative block aspect-[4/3] overflow-hidden rounded-md border bg-surface-2"
+                      >
+                        <Image
+                          src={g.src}
+                          alt={g.alt[language]}
+                          fill
+                          sizes="(min-width: 1024px) 280px, (min-width: 640px) 33vw, 50vw"
+                          className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                        />
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
               {e.file && (
                 <a
                   href={e.file.href}

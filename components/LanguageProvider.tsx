@@ -70,7 +70,10 @@ const ui: Record<Lang, Record<string, string>> = {
 
     'projects.kicker': 'Réalisations',
     'projects.title': 'Projets',
-    'projects.intro': 'Trois études de cas détaillées, puis l’index de toutes mes réalisations, filtrable par discipline.',
+    'projects.intro': 'Mes conceptions en images, trois études de cas détaillées, puis l’index de toutes mes réalisations.',
+    'projects.sheets.kicker': 'Conception mécanique',
+    'projects.sheets.title': 'Du modèle 3D à la mise en plan',
+    'projects.zoom': 'Ouvrir l’image en grand',
     'projects.case': 'Étude de cas',
     'projects.frame': 'Cadre',
     'projects.place': 'Lieu',
@@ -205,7 +208,10 @@ const ui: Record<Lang, Record<string, string>> = {
 
     'projects.kicker': 'Work',
     'projects.title': 'Projects',
-    'projects.intro': 'Three in-depth case studies, then an index of all my work, filterable by discipline.',
+    'projects.intro': 'My designs in pictures, three in-depth case studies, then an index of all my work.',
+    'projects.sheets.kicker': 'Mechanical design',
+    'projects.sheets.title': 'From the 3D model to the drawing',
+    'projects.zoom': 'Open the full-size image',
     'projects.case': 'Case study',
     'projects.frame': 'Context',
     'projects.place': 'Place',

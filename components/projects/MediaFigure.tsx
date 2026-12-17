@@ -91,9 +91,10 @@ export function MediaFigure({
         {isVideo ? (
           <VideoPlayer media={media} label={media.caption[language]} />
         ) : (
-          <div className="overflow-hidden rounded-md border bg-surface-2">
+          <a href={media.src} target="_blank" rel="noopener noreferrer" title={t('projects.zoom')} className="block cursor-zoom-in overflow-hidden rounded-md border bg-surface-2">
             <Image src={media.src} alt={media.alt?.[language] ?? ''} width={media.width} height={media.height} sizes={sizes} className="h-auto w-full" />
-          </div>
+            <span className="sr-only"> ({t('projects.zoom')})</span>
+          </a>
         )}
       </div>
       <figcaption className="mt-4">

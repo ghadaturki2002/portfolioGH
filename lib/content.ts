@@ -57,8 +57,8 @@ export const identity = fixFr({
     en: 'I draw the part, wire the board, write the code.',
   } as L,
   tagline: {
-    fr: 'Ingénieure diplômée d’ESPRIT, spécialité mécatronique. Je relie conception mécanique, automatisme, systèmes embarqués et intelligence artificielle, du modèle 3D jusqu’au prototype qui fonctionne.',
-    en: 'ESPRIT engineering graduate, specialized in mechatronics. I connect mechanical design, automation, embedded systems and artificial intelligence, from the 3D model to a working prototype.',
+    fr: 'Ingénieure diplômée d’ESPRIT, spécialité mécatronique. Je conçois sous SolidWorks et CATIA V5, j’automatise et je programme, du modèle 3D jusqu’au prototype qui fonctionne.',
+    en: 'ESPRIT engineering graduate, specialized in mechatronics. I design in SolidWorks and CATIA V5, automate and program, from the 3D model to a working prototype.',
   } as L,
   availability: { fr: 'Disponible immédiatement', en: 'Available immediately' } as L,
   email: 'turkii.ghada@gmail.com',
@@ -109,8 +109,8 @@ export const worlds = disciplines
 /* ------------------------------------------------------------------ */
 export const pitch = fixFr({
   question: {
-    fr: 'Vous cherchez une ingénieure qui conçoit, câble, code et déploie l’IA ?',
-    en: 'Looking for an engineer who designs, wires, codes and deploys AI?',
+    fr: 'Vous cherchez une ingénieure qui conçoit, automatise et programme ?',
+    en: 'Looking for an engineer who designs, automates and programs?',
   } as L,
   answer: { fr: 'Elle est devant vous.', en: 'You’re looking at her.' } as L,
   proofs: [
@@ -123,11 +123,11 @@ export const pitch = fixFr({
       },
     },
     {
-      figure: { fr: 'Depuis 2023', en: 'Since 2023' },
-      title: { fr: 'Un banc en service chez MATECH', en: 'A rig in service at MATECH' },
+      figure: { fr: 'CAO 3D', en: '3D CAD' },
+      title: { fr: 'De l’idée à la mise en plan', en: 'From the idea to the drawing' },
       detail: {
-        fr: 'L’émulateur de pannes pour groupe électrogène conçu pendant mon PFE de licence (Guard Revolution AMF25, Arduino) y est utilisé depuis 2023.',
-        en: 'The generator-set fault emulator built during my bachelor’s final project (Guard Revolution AMF25, Arduino) has been in use there since 2023.',
+        fr: 'Système de chargement sur convoyeur, poste de travail, armoire de banc et boîtier de commande conçus sous SolidWorks ; pièce et support pour un bras 6 axes sous CATIA V5.',
+        en: 'Conveyor loading system, workstation, bench cabinet and control box designed in SolidWorks; part and fixture for a 6-axis arm in CATIA V5.',
       },
     },
     {
@@ -139,11 +139,11 @@ export const pitch = fixFr({
       },
     },
     {
-      figure: { fr: 'IA · IoT · RA', en: 'AI · IoT · AR' },
-      title: { fr: 'Un jumeau numérique complet', en: 'A complete digital twin' },
+      figure: { fr: 'Depuis 2023', en: 'Since 2023' },
+      title: { fr: 'Un banc en service chez MATECH', en: 'A rig in service at MATECH' },
       detail: {
-        fr: 'PFE chez TUNIAOS : modèles Random Forest et LSTM pour la RUL, chaîne ESP32, MQTT et Node-RED, interface de réalité augmentée sous Unity.',
-        en: 'Final-year project at TUNIAOS: Random Forest and LSTM models for RUL, an ESP32, MQTT and Node-RED chain, and an augmented-reality interface in Unity.',
+        fr: 'L’émulateur de pannes pour groupe électrogène conçu pendant mon PFE de licence (Guard Revolution AMF25, Arduino) y est utilisé depuis 2023.',
+        en: 'The generator-set fault emulator built during my bachelor’s final project (Guard Revolution AMF25, Arduino) has been in use there since 2023.',
       },
     },
   ] as { figure: L; title: L; detail: L }[],
@@ -156,12 +156,12 @@ export const about = fixFr({
   paragraphs: {
     fr: [
       'Je suis ingénieure en génie électromécanique, diplômée d’ESPRIT avec la spécialité mécatronique (2024 – 2026). J’y ai soutenu mon projet de fin d’études avec la mention Excellent. Auparavant, j’ai obtenu à l’ISTIC un Mastère professionnel en mécatronique.',
-      'Mon domaine, c’est la jonction entre la mécanique, l’électronique et le logiciel. Je modélise sous SolidWorks et CATIA V5, je programme aussi bien des cartes ESP32 ou STM32 que des automates Siemens, et j’entraîne des modèles d’IA en Python. Mon projet de fin d’études chez TUNIAOS réunit tout cela : un jumeau numérique qui associe IA, IoT et réalité augmentée au service de la maintenance prédictive.',
+      'Mon domaine, c’est la jonction entre la mécanique, l’automatisme et le logiciel. Je pars du besoin de l’atelier, je fais l’analyse fonctionnelle, puis je conçois sous SolidWorks ou CATIA V5 : système de chargement sur convoyeur, poste de travail, armoire de banc. Je programme aussi des automates Siemens, un bras robotisé 6 axes et des cartes ESP32 ou STM32. Mon projet de fin d’études chez TUNIAOS, un jumeau numérique de machine industrielle, réunit ces compétences au service de la maintenance prédictive.',
       'J’ai aussi appris à travailler en équipe multiculturelle, en France lors de l’Erasmus+ Glocal Leadership Summer School de l’Université Côte d’Azur (2026), et en Türkiye comme volontaire AIESEC (2023).',
     ],
     en: [
       'I am an electromechanical engineer, graduated from ESPRIT with a specialization in mechatronics (2024 – 2026). I defended my final-year project there with the mention Excellent. Before that, I earned a Professional Master’s in Mechatronics at ISTIC.',
-      'My field is where mechanics, electronics and software meet. I model in SolidWorks and CATIA V5, program ESP32 or STM32 boards as well as Siemens PLCs, and train AI models in Python. My final-year project at TUNIAOS brings all of this together: a digital twin that combines AI, IoT and augmented reality for predictive maintenance.',
+      'My field is where mechanics, automation and software meet. I start from the shop-floor need, run the functional analysis, then design in SolidWorks or CATIA V5: a conveyor loading system, a workstation, a bench cabinet. I also program Siemens PLCs, a 6-axis robotic arm and ESP32 or STM32 boards. My final-year project at TUNIAOS, a digital twin of an industrial machine, brings these skills together for predictive maintenance.',
       'I have also learned to work in multicultural teams, in France at the Erasmus+ Glocal Leadership Summer School of Université Côte d’Azur (2026), and in Türkiye as an AIESEC volunteer (2023).',
     ],
   } as LList,
@@ -249,12 +249,14 @@ export const experiences: Experience[] = fixFr([
     bullets: {
       fr: [
         'Développé une application mobile de réalité augmentée avec Unity, Vuforia et C# pour identifier les composants d’un groupe électrogène VISA et accompagner les opérations de maintenance.',
-        'Réalisé la modélisation 3D du groupe électrogène et de ses composants sous SolidWorks et Blender, ainsi qu’un émulateur physique basé sur Arduino.',
+        'Conçu l’armoire du banc didactique sous SolidWorks : modèle 3D et mise en plan cotée (aluminium et MDF).',
+        'Complété sous SolidWorks le modèle 3D du groupe électrogène fourni par le fabricant (batterie, pistons, ventilateur), allégé ensuite sous Blender, et réalisé un émulateur physique basé sur Arduino.',
         'Intégré un quiz d’évaluation et un plan de maintenance préventive ; solution validée par les techniciens et la direction.',
       ],
       en: [
         'Developed a mobile augmented reality application with Unity, Vuforia and C# to identify the components of a VISA generator set and support maintenance operations.',
-        'Carried out the 3D modeling of the generator set and its components in SolidWorks and Blender, as well as a physical emulator based on Arduino.',
+        'Designed the teaching bench cabinet in SolidWorks: 3D model and dimensioned drawing (aluminium and MDF).',
+        'Completed the manufacturer’s 3D model of the generator set in SolidWorks (battery, pistons, fan), then simplified it in Blender, and built a physical emulator based on Arduino.',
         'Integrated an assessment quiz and a preventive maintenance plan; solution validated by the technicians and management.',
       ],
     },
@@ -277,12 +279,14 @@ export const experiences: Experience[] = fixFr([
     end: '2025-08',
     bullets: {
       fr: [
-        'Développé une application Python de suivi de production intégrant l’identification des opérateurs par QR code, la gestion des shifts, un tableau de bord et l’export Excel, en remplacement du suivi papier.',
-        'Conçu et mis en service un poste de comptage automatique en bout de ligne (capteur E3F-DS30C4, Arduino et SolidWorks), connecté à l’application de suivi.',
+        'Développé une application Python de suivi de production intégrant l’identification des opérateurs par QR code, la gestion des shifts, un tableau de bord et l’export Excel, conçue pour remplacer le suivi papier.',
+        'Conçu sous SolidWorks un poste de finition et un tunnel qui guide les câbles devant le capteur.',
+        'Réalisé un prototype de comptage automatique des câbles (capteur E3F-DS30C4 et Arduino).',
       ],
       en: [
-        'Developed a Python production tracking application featuring operator identification by QR code, shift management, a dashboard and Excel export, replacing paper-based tracking.',
-        'Designed and commissioned an automatic end-of-line counting station (E3F-DS30C4 sensor, Arduino and SolidWorks), connected to the tracking application.',
+        'Developed a Python production tracking application featuring operator identification by QR code, shift management, a dashboard and Excel export, designed to replace paper-based tracking.',
+        'Designed in SolidWorks a finishing workstation and a tunnel that guides the cables past the sensor.',
+        'Built an automatic cable-counting prototype (E3F-DS30C4 sensor and Arduino).',
       ],
     },
     disciplines: ['mech', 'elec', 'soft'],
@@ -575,21 +579,23 @@ export const projects: Project[] = fixFr([
     },
     work: {
       fr: [
-        'Modélisation 3D du groupe électrogène et de ses composants sous SolidWorks, puis préparation des modèles dans Blender, allégés pour rester fluides sur téléphone.',
+        'Conception de l’armoire du banc didactique sous SolidWorks : modèle 3D et mise en plan cotée (aluminium et MDF).',
+        'Modèle 3D du groupe électrogène fourni par le fabricant, complété sous SolidWorks (batterie, pistons, ventilateur), puis allégé dans Blender pour rester fluide sur téléphone.',
         'Application mobile sous Unity, Vuforia et C# : pointé vers la machine, le téléphone superpose le modèle 3D au groupe réel ; le composant concerné ressort en rouge et un toucher l’isole avec ses informations.',
         'Quiz d’évaluation et plan de maintenance préventive intégrés à l’application.',
         'Émulateur physique basé sur Arduino.',
       ],
       en: [
-        '3D modeling of the generator set and its components in SolidWorks, then model preparation in Blender, simplified to stay smooth on a phone.',
+        'Teaching bench cabinet designed in SolidWorks: 3D model and dimensioned drawing (aluminium and MDF).',
+        'Manufacturer’s 3D model of the generator set completed in SolidWorks (battery, pistons, fan), then simplified in Blender to stay smooth on a phone.',
         'Mobile app built with Unity, Vuforia and C#: pointed at the machine, the phone overlays the 3D model on the real generator; the relevant component turns red and a tap isolates it with its information.',
         'Assessment quiz and preventive maintenance plan built into the app.',
         'Physical emulator based on Arduino.',
       ],
     },
     role: {
-      fr: 'Projet mené seule, de la modélisation 3D au développement complet de l’application.',
-      en: 'Run on my own, from 3D modeling to full app development.',
+      fr: 'Projet mené seule, de la conception de l’armoire au développement complet de l’application.',
+      en: 'Run on my own, from the cabinet design to full app development.',
     },
     results: {
       fr: [
@@ -631,6 +637,9 @@ export const projects: Project[] = fixFr([
       },
     },
     media: [
+      { type: 'image', src: '/conception/matech-armoire-3d.jpg', width: 822, height: 661, alt: { fr: 'Modèle 3D de l’armoire du banc didactique', en: '3D model of the teaching bench cabinet' }, caption: { fr: 'Armoire du banc didactique : modèle 3D sous SolidWorks.', en: 'Teaching bench cabinet: 3D model in SolidWorks.' } },
+      { type: 'image', src: '/conception/matech-armoire-plan.jpg', width: 1241, height: 1754, alt: { fr: 'Mise en plan cotée de l’armoire, avec ses vues et son cartouche', en: 'Dimensioned drawing of the cabinet with its views and title block' }, caption: { fr: 'Armoire du banc didactique : mise en plan cotée.', en: 'Teaching bench cabinet: dimensioned drawing.' } },
+      { type: 'image', src: '/conception/matech-groupe-pieces.jpg', width: 775, height: 627, alt: { fr: 'Groupe électrogène dans SolidWorks, avec la batterie, les pistons et le ventilateur', en: 'Generator set in SolidWorks, with the battery, pistons and fan' }, caption: { fr: 'Modèle du fabricant complété sous SolidWorks : batterie, pistons et ventilateur.', en: 'Manufacturer’s model completed in SolidWorks: battery, pistons and fan.' } },
       {
         type: 'image',
         src: '/app.jpg',
@@ -653,9 +662,6 @@ export const projects: Project[] = fixFr([
         },
         caption: { fr: 'Préparation du modèle 3D dans Blender.', en: 'Preparing the 3D model in Blender.' },
       },
-      { type: 'image', src: '/conception/matech-armoire-3d.jpg', width: 822, height: 661, alt: { fr: 'Modèle 3D de l’armoire du banc didactique', en: '3D model of the teaching bench cabinet' }, caption: { fr: 'Armoire du banc didactique : modèle 3D sous SolidWorks.', en: 'Teaching bench cabinet: 3D model in SolidWorks.' } },
-      { type: 'image', src: '/conception/matech-armoire-plan.jpg', width: 1241, height: 1754, alt: { fr: 'Mise en plan cotée de l’armoire, avec ses vues et son cartouche', en: 'Dimensioned drawing of the cabinet with its views and title block' }, caption: { fr: 'Armoire du banc didactique : mise en plan cotée.', en: 'Teaching bench cabinet: dimensioned drawing.' } },
-      { type: 'image', src: '/conception/matech-groupe-pieces.jpg', width: 775, height: 627, alt: { fr: 'Groupe électrogène dans SolidWorks, avec la batterie, les pistons et le ventilateur', en: 'Generator set in SolidWorks, with the battery, pistons and fan' }, caption: { fr: 'Modèle du fabricant complété sous SolidWorks : batterie, pistons et ventilateur.', en: 'Manufacturer’s model completed in SolidWorks: battery, pistons and fan.' } },
     ],
   },
   {
@@ -742,49 +748,87 @@ export const projects: Project[] = fixFr([
 
   /* ===================== AUTRES RÉALISATIONS ===================== */
   {
-    id: 'gd-tunisie',
+    id: 'csm-gias',
     code: 'P-04',
+    disciplines: ['mech', 'elec'],
+    kind: { fr: 'Stage de technicien · CSM-GIAS', en: 'Technician internship · CSM-GIAS' },
+    period: { fr: 'Janvier – Février 2022', en: 'January – February 2022' },
+    title: { fr: 'Placement automatique de récipients sur convoyeur', en: 'Automatic container placement on a conveyor' },
+    summary: {
+      fr: 'Étude de conception sous SolidWorks : un système qui place automatiquement les récipients sur un convoyeur Trepko.',
+      en: 'Design study in SolidWorks: a system that automatically places containers on a Trepko conveyor.',
+    },
+    tech: ['SolidWorks', 'Arduino', 'Analyse fonctionnelle'],
+    thumb: '/conception/csm-gias-systeme.jpg',
+    thumbAlt: { fr: 'Modèle SolidWorks du système de placement sur convoyeur', en: 'SolidWorks model of the conveyor placement system' },
+    context: {
+      fr: 'Sur une remplisseuse Trepko, un opérateur posait les seaux à la main sur le tapis.',
+      en: 'On a Trepko filling machine, a worker placed the buckets on the belt by hand.',
+    },
+    work: {
+      fr: [
+        'Analyse fonctionnelle du besoin et comparaison des solutions.',
+        'Conception du système sous SolidWorks.',
+        'Programme de détection du seau par capteur à ultrasons (Arduino).',
+      ],
+      en: [
+        'Functional analysis of the need and comparison of solutions.',
+        'System design in SolidWorks.',
+        'Bucket detection program with an ultrasonic sensor (Arduino).',
+      ],
+    },
+    results: {
+      fr: ['Étude de conception complète, sans prototype.'],
+      en: ['Complete design study, no prototype.'],
+    },
+    media: [
+      { type: 'image', src: '/conception/csm-gias-systeme.jpg', width: 736, height: 683, alt: { fr: 'Modèle 3D du système de placement des seaux au-dessus du convoyeur', en: '3D model of the bucket placement system above the conveyor' }, caption: { fr: 'Conception du système sous SolidWorks.', en: 'System design in SolidWorks.' } },
+    ],
+  },
+  {
+    id: 'gd-tunisie',
+    code: 'P-05',
     disciplines: ['mech', 'elec', 'soft'],
     kind: { fr: 'Stage d’ingénieur · GD Tunisie', en: 'Engineering internship · GD Tunisie' },
     period: { fr: 'Juillet – Août 2025', en: 'July – August 2025' },
     team: { fr: 'Individuel', en: 'Individual' },
-    title: { fr: 'Suivi de production digitalisé et comptage automatique', en: 'Digital production tracking and automatic counting' },
+    title: { fr: 'Poste de finition, comptage automatique et suivi de production', en: 'Finishing workstation, automatic counting and production tracking' },
     summary: {
-      fr: 'Une application Python remplace le suivi papier d’un fabricant de câbles, reliée à un poste de comptage automatique en bout de ligne.',
-      en: 'A Python application replaces a cable manufacturer’s paper tracking, linked to an automatic end-of-line counting station.',
+      fr: 'Un poste de finition et un tunnel de guidage conçus sous SolidWorks, un prototype de comptage automatique et une application Python pour remplacer le suivi papier d’un fabricant de câbles.',
+      en: 'A finishing workstation and a guiding tunnel designed in SolidWorks, an automatic counting prototype and a Python application to replace a cable manufacturer’s paper tracking.',
     },
-    tech: ['Python', 'QR code', 'Arduino', 'E3F-DS30C4', 'SolidWorks', 'Excel'],
-    thumb: '/GD12.png',
-    thumbAlt: { fr: 'Prototype du poste de comptage relié à un ordinateur', en: 'Counting station prototype connected to a laptop' },
+    tech: ['SolidWorks', 'Python', 'E3F-DS30C4', 'Arduino', 'QR code', 'Excel'],
+    thumb: '/conception/gd-poste-finition.jpg',
+    thumbAlt: { fr: 'Modèle 3D du poste de finition', en: '3D model of the finishing workstation' },
     context: {
       fr: 'Chez GD Tunisie, fabricant de câbles, le suivi de production se faisait entièrement sur papier.',
       en: 'At GD Tunisie, a cable manufacturer, production tracking was done entirely on paper.',
     },
     work: {
       fr: [
+        'Conception sous SolidWorks du poste de finition et d’un tunnel qui guide les câbles devant le capteur.',
+        'Prototype de comptage : un capteur E3F-DS30C4 relié à une carte Arduino détecte chaque câble et l’ajoute au comptage.',
         'Application Python : ajout d’un ouvrier avec photo et QR code, QR codes d’opération, début et fin de shift, tableau de bord avec historique et export Excel.',
-        'Poste de comptage en bout de ligne, conçu sous SolidWorks : un capteur E3F-DS30C4 relié à une carte Arduino détecte chaque câble terminé et l’ajoute au comptage.',
-        'Le poste de comptage est connecté à l’application de suivi.',
       ],
       en: [
+        'SolidWorks design of the finishing workstation and of a tunnel that guides the cables past the sensor.',
+        'Counting prototype: an E3F-DS30C4 sensor wired to an Arduino board detects each cable and adds it to the count.',
         'Python application: adding a worker with photo and QR code, operation QR codes, shift start and end, a dashboard with history and Excel export.',
-        'End-of-line counting station designed in SolidWorks: an E3F-DS30C4 sensor wired to an Arduino board detects each finished cable and adds it to the count.',
-        'The counting station is connected to the tracking application.',
       ],
     },
     role: { fr: 'Conception et développement en autonomie, sur site.', en: 'Designed and developed autonomously, on site.' },
     results: {
-      fr: ['Poste de comptage conçu et mis en service, connecté à l’application qui remplace le suivi papier.'],
-      en: ['Counting station designed and commissioned, connected to the application that replaces paper tracking.'],
+      fr: ['Poste de finition et tunnel conçus en 3D, prototype de comptage réalisé, application de suivi développée ; l’entreprise atteste de sa pleine satisfaction.'],
+      en: ['Workstation and tunnel designed in 3D, counting prototype built, tracking application developed; the company’s letter states full satisfaction.'],
     },
     learned: {
       fr: 'Partir d’un besoin concret d’atelier : remplacer un suivi papier par un outil numérique simple, pensé pour être utilisé chaque jour par les opérateurs.',
       en: 'Starting from a real shop-floor need: replacing paper tracking with a simple digital tool designed for operators to use every day.',
     },
     media: [
-      { type: 'image', src: '/GD12.png', width: 681, height: 513, alt: { fr: 'Prototype du poste de comptage : capteur sur rail, carte Arduino et ordinateur portable', en: 'Counting station prototype: sensor on a rail, Arduino board and laptop' }, caption: { fr: 'Prototype du poste de comptage.', en: 'Counting station prototype.' } },
       { type: 'image', src: '/conception/gd-poste-finition.jpg', width: 1500, height: 844, alt: { fr: 'Modèle 3D du poste de finition, sous plusieurs angles', en: '3D model of the finishing workstation from several angles' }, caption: { fr: 'Poste de finition : conception sous SolidWorks.', en: 'Finishing workstation: design in SolidWorks.' } },
-      { type: 'image', src: '/conception/gd-tunnel.jpg', width: 1474, height: 794, alt: { fr: 'Modèle 3D du tunnel qui guide les câbles', en: '3D model of the tunnel that guides the cables' }, caption: { fr: 'Tunnel de guidage des câbles sous SolidWorks.', en: 'Cable-guiding tunnel in SolidWorks.' } },
+      { type: 'image', src: '/conception/gd-tunnel-guidage.jpg', width: 680, height: 480, alt: { fr: 'Modèle 3D du tunnel qui guide les câbles', en: '3D model of the tunnel that guides the cables' }, caption: { fr: 'Tunnel de guidage des câbles sous SolidWorks.', en: 'Cable-guiding tunnel in SolidWorks.' } },
+      { type: 'image', src: '/GD12.png', width: 681, height: 513, alt: { fr: 'Prototype du poste de comptage : capteur sur rail, carte Arduino et ordinateur portable', en: 'Counting station prototype: sensor on a rail, Arduino board and laptop' }, caption: { fr: 'Prototype du poste de comptage.', en: 'Counting station prototype.' } },
       { type: 'image', src: '/gd4.png', width: 936, height: 566, alt: { fr: 'Tableau de bord de suivi des câbles et des opérations, avec export Excel', en: 'Cable and operation tracking dashboard with Excel export' }, caption: { fr: 'Tableau de bord et export Excel.', en: 'Dashboard and Excel export.' } },
       { type: 'image', src: '/gd.png', width: 732, height: 637, alt: { fr: 'Menu de l’application de gestion de production', en: 'Production management app menu' }, caption: { fr: 'Menu principal.', en: 'Main menu.' } },
       { type: 'image', src: '/gd5.png', width: 752, height: 592, alt: { fr: 'Écran de début de shift', en: 'Shift start screen' }, caption: { fr: 'Début de shift.', en: 'Shift start.' } },
@@ -795,7 +839,7 @@ export const projects: Project[] = fixFr([
   },
   {
     id: 'emulateur-pannes',
-    code: 'P-05',
+    code: 'P-06',
     disciplines: ['mech', 'elec', 'soft'],
     kind: { fr: 'PFE de licence · MATECH', en: 'Bachelor’s final project · MATECH' },
     period: { fr: 'Février – Juin 2023', en: 'February – June 2023' },
@@ -850,87 +894,44 @@ export const projects: Project[] = fixFr([
     ],
   },
   {
-    id: 'csm-gias',
-    code: 'P-06',
-    disciplines: ['mech', 'elec'],
-    kind: { fr: 'Stage de technicien · CSM-GIAS', en: 'Technician internship · CSM-GIAS' },
-    period: { fr: 'Janvier – Février 2022', en: 'January – February 2022' },
-    title: { fr: 'Placement automatique de récipients sur convoyeur', en: 'Automatic container placement on a conveyor' },
-    summary: {
-      fr: 'Étude de conception sous SolidWorks : un système qui place automatiquement les récipients sur un convoyeur Trepko.',
-      en: 'Design study in SolidWorks: a system that automatically places containers on a Trepko conveyor.',
-    },
-    tech: ['SolidWorks', 'Arduino', 'Analyse fonctionnelle'],
-    thumb: '/conception/csm-gias-systeme.jpg',
-    thumbAlt: { fr: 'Modèle SolidWorks du système de placement sur convoyeur', en: 'SolidWorks model of the conveyor placement system' },
-    context: {
-      fr: 'Sur une remplisseuse Trepko, un opérateur posait les seaux à la main sur le tapis.',
-      en: 'On a Trepko filling machine, a worker placed the buckets on the belt by hand.',
-    },
-    work: {
-      fr: [
-        'Analyse fonctionnelle du besoin et comparaison des solutions.',
-        'Conception du système sous SolidWorks.',
-        'Programme de détection du seau par capteur à ultrasons (Arduino).',
-      ],
-      en: [
-        'Functional analysis of the need and comparison of solutions.',
-        'System design in SolidWorks.',
-        'Bucket detection program with an ultrasonic sensor (Arduino).',
-      ],
-    },
-    results: {
-      fr: ['Étude de conception complète, sans prototype.'],
-      en: ['Complete design study, no prototype.'],
-    },
-    media: [
-      { type: 'image', src: '/conception/csm-gias-systeme.jpg', width: 736, height: 683, alt: { fr: 'Modèle 3D du système de placement des seaux au-dessus du convoyeur', en: '3D model of the bucket placement system above the conveyor' }, caption: { fr: 'Conception du système sous SolidWorks.', en: 'System design in SolidWorks.' } },
-    ],
-  },
-  {
-    id: 'mes',
+    id: 'bras-6-axes',
     code: 'P-07',
-    disciplines: ['elec', 'soft'],
-    kind: { fr: 'Projet académique · ESPRIT', en: 'Academic project · ESPRIT' },
-    period: { fr: '2026', en: '2026' },
+    disciplines: ['mech', 'elec'],
+    kind: { fr: 'Projet académique', en: 'Academic project' },
+    period: { fr: '2024', en: '2024' },
     team: { fr: 'Individuel', en: 'Individual' },
-    title: { fr: 'MES : suivi de production en temps réel', en: 'MES: real-time production tracking' },
+    title: { fr: 'Bras robotisé 6 axes : gravure sur bois', en: '6-axis robotic arm: wood engraving' },
     summary: {
-      fr: 'Carte d’acquisition Arduino et interface WinDev : arrêts avec MTTR et MTBF, production conforme et non conforme, consommations. Projet noté 19/20.',
-      en: 'Arduino acquisition board and WinDev interface: stoppages with MTTR and MTBF, conforming and non-conforming output, consumption. Graded 19/20.',
+      fr: 'Conception sous CATIA V5 de la pièce et de son support, puis programmation sous RT ToolBox des trajectoires qui gravent le motif « MECA ».',
+      en: 'Part and fixture designed in CATIA V5, then RT ToolBox toolpaths programmed to engrave the “MECA” pattern.',
     },
-    tech: ['WinDev', 'Arduino', 'MTTR / MTBF'],
-    thumb: '/mes1.png',
-    thumbAlt: { fr: 'Interface du MES', en: 'MES interface' },
-    thumbPosition: 'top',
+    tech: ['CATIA V5', 'RT ToolBox', 'Robot 6 axes'],
+    thumb: '/rttoolbox.png',
+    thumbAlt: { fr: 'Simulation du bras robotisé sous RT ToolBox', en: 'Robotic arm simulation in RT ToolBox' },
     context: {
-      fr: 'Un MES capte ce qui se passe sur la ligne et le transforme en indicateurs exploitables, entre l’atelier et le pilotage.',
-      en: 'A MES captures what happens on the line and turns it into usable indicators, between the shop floor and management.',
+      fr: 'Projet libre dont j’ai choisi le sujet : prendre en main un bras robotisé à 6 axes via son logiciel de programmation et lui faire réaliser une gravure. L’enjeu : passer d’un motif dessiné sur ordinateur à un mouvement précis exécuté par le robot.',
+      en: 'An open project whose topic I chose: getting to grips with a 6-axis robotic arm through its programming software and having it engrave a pattern. The challenge: going from a pattern drawn on a computer to a precise motion executed by the robot.',
     },
     work: {
       fr: [
-        'Acquisition : une carte Arduino lit les capteurs (niveau de matière première, température) ainsi que les signaux de production et d’arrêt.',
-        'Logiciel : interface MES et base de données sous WinDev, avec le suivi des arrêts (type, date, heure) et le calcul du MTTR et du MTBF, la production journalière conforme, non conforme et totale, et les consommations.',
+        'Conception sous CATIA V5 de la pièce à graver, portant le motif « MECA », et du support monté sur le bras.',
+        'Programmation du bras 6 axes sous RT ToolBox : définition des trajectoires pour suivre fidèlement le tracé du motif.',
       ],
       en: [
-        'Acquisition: an Arduino board reads the sensors (raw-material level, temperature) and the production and stoppage signals.',
-        'Software: MES interface and database in WinDev, with stoppage tracking (type, date, time) and MTTR and MTBF computation, daily conforming, non-conforming and total output, and consumption.',
+        'CATIA V5 design of the part to engrave, bearing the “MECA” pattern, and of the fixture mounted on the arm.',
+        'Programming the 6-axis arm in RT ToolBox: defining toolpaths that faithfully follow the pattern.',
       ],
     },
-    role: { fr: 'Projet réalisé seule, de la carte d’acquisition à l’interface.', en: 'Built on my own, from the acquisition board to the interface.' },
     results: {
-      fr: ['Système complet qui acquiert les données en temps réel et restitue les indicateurs.', 'Projet noté 19/20.'],
-      en: ['A complete system that acquires data in real time and reports the indicators.', 'Graded 19/20.'],
+      fr: ['Un programme fonctionnel qui fait suivre et graver le motif au bras, du modèle CAO jusqu’au mouvement du robot.'],
+      en: ['A working program that makes the arm follow and engrave the pattern, from the CAD model to the robot’s motion.'],
     },
     learned: {
-      fr: 'Passer des formules de fiabilité à un calcul juste du MTBF et du MTTR à partir de vraies données d’arrêt.',
-      en: 'Going from reliability formulas to a correct MTBF and MTTR computation based on real stoppage data.',
+      fr: 'Programmer un robot industriel : définir des trajectoires propres et sûres, et faire en sorte qu’un motif dessiné en CAO se traduise fidèlement en mouvement.',
+      en: 'Programming an industrial robot: defining clean, safe toolpaths and making a CAD pattern translate faithfully into motion.',
     },
     media: [
-      { type: 'image', src: '/mes1.png', width: 1107, height: 1008, alt: { fr: 'Interface MES : capteurs, température, MTBF et MTTR', en: 'MES interface: sensors, temperature, MTBF and MTTR' }, caption: { fr: 'Vue de supervision.', en: 'Supervision view.' } },
-      { type: 'image', src: '/MES2.png', width: 1915, height: 946, alt: { fr: 'Tableau de suivi dans l’interface WinDev', en: 'Tracking table in the WinDev interface' }, caption: { fr: 'Suivi des arrêts.', en: 'Stoppage tracking.' } },
-      { type: 'image', src: '/MES3.png', width: 1913, height: 945, alt: { fr: 'Liste des arrêts dans l’interface WinDev', en: 'Stoppage list in the WinDev interface' }, caption: { fr: 'Historique.', en: 'History.' } },
-      { type: 'image', src: '/mes4.png', width: 1917, height: 951, alt: { fr: 'Tableau de production dans l’interface WinDev', en: 'Production table in the WinDev interface' }, caption: { fr: 'Production journalière.', en: 'Daily output.' } },
+      { type: 'image', src: '/rttoolbox.png', width: 822, height: 521, alt: { fr: 'Bras robotisé gravant le motif MECA dans la simulation RT ToolBox', en: 'Robotic arm engraving the MECA pattern in the RT ToolBox simulation' }, caption: { fr: 'Trajectoire de gravure simulée sous RT ToolBox.', en: 'Engraving toolpath simulated in RT ToolBox.' } },
     ],
   },
   {
@@ -979,8 +980,118 @@ export const projects: Project[] = fixFr([
     },
   },
   {
-    id: 'reservoir-iot',
+    id: 'pick-place',
     code: 'P-09',
+    disciplines: ['elec'],
+    kind: { fr: 'Projet académique · ESPRIT', en: 'Academic project · ESPRIT' },
+    period: { fr: '2024', en: '2024' },
+    team: { fr: 'Équipe de 5', en: 'Team of 5' },
+    title: { fr: 'Pick & Place automatisé sur S7-1200', en: 'Automated pick & place on an S7-1200' },
+    summary: {
+      fr: 'Empilage automatique de caisses modélisé en GRAFCET, programmé en Ladder et validé en simulation 3D sous Factory I/O.',
+      en: 'Automatic crate stacking modeled in GRAFCET, programmed in Ladder and validated in 3D simulation with Factory I/O.',
+    },
+    tech: ['S7-1200', 'GRAFCET', 'Ladder', 'Factory I/O'],
+    schematic: 'gantry',
+    context: {
+      fr: 'Automatiser une opération de pick & place : empiler des caisses du bas vers le haut sans intervention, et valider le programme automate en simulation avant tout matériel.',
+      en: 'Automating a pick & place operation: stacking crates bottom to top with no intervention, and validating the PLC program in simulation before any hardware.',
+    },
+    work: {
+      fr: [
+        'Modélisation du fonctionnement en GRAFCET, puis traduction en Ladder pour l’automate Siemens S7-1200.',
+        'Gestion de l’empilage avec deux compteurs, horizontal et vertical, qui suivent la position de chaque caisse et déclenchent l’étape suivante.',
+        'Validation sous Factory I/O, qui reproduit l’usine en 3D.',
+      ],
+      en: [
+        'Operation modeled in GRAFCET, then translated into Ladder for the Siemens S7-1200 PLC.',
+        'Stacking managed with two counters, horizontal and vertical, that track each crate’s position and trigger the next step.',
+        'Validation in Factory I/O, which recreates the plant in 3D.',
+      ],
+    },
+    role: {
+      fr: 'Travail en équipe de 5 : modélisation GRAFCET et programmation Ladder de l’empilage.',
+      en: 'Team of 5: GRAFCET modeling and Ladder programming of the stacking.',
+    },
+    results: {
+      fr: ['Cycle automatique complet en simulation : caisses empilées de façon fiable, du bas vers le haut.'],
+      en: ['Full automatic cycle in simulation: crates stacked reliably, bottom to top.'],
+    },
+    learned: {
+      fr: 'Enchaîner les étapes au bon moment, et mesurer l’intérêt de la simulation pour valider un programme automate avant le terrain.',
+      en: 'Chaining steps at the right moment, and seeing the value of simulation to validate a PLC program before going on site.',
+    },
+  },
+  {
+    id: 'suiveur-ligne',
+    code: 'P-10',
+    disciplines: ['mech', 'elec'],
+    kind: { fr: 'Projet académique', en: 'Academic project' },
+    title: { fr: 'Robot suiveur de ligne, anti-obstacles et parking', en: 'Line-following, obstacle-avoiding, self-parking robot' },
+    summary: {
+      fr: 'Robot mobile autonome qui suit une ligne, évite les obstacles et se gare seul, grâce à des capteurs infrarouges et à ultrasons.',
+      en: 'Autonomous mobile robot that follows a line, avoids obstacles and parks itself, using infrared and ultrasonic sensors.',
+    },
+    tech: ['Arduino', 'SolidWorks', 'Capteurs IR', 'Ultrasons', 'Robotique mobile'],
+    schematic: 'line-follower',
+    role: {
+      fr: 'Conception mécanique sous SolidWorks, électronique et programmation des comportements sous Arduino.',
+      en: 'Mechanical design in SolidWorks, electronics and behavior programming on Arduino.',
+    },
+    learned: {
+      fr: 'Robotique mobile, asservissement par capteurs et logique de commande embarquée.',
+      en: 'Mobile robotics, sensor-based control and embedded control logic.',
+    },
+  },
+  {
+    id: 'mes',
+    code: 'P-11',
+    disciplines: ['elec', 'soft'],
+    kind: { fr: 'Projet académique · ESPRIT', en: 'Academic project · ESPRIT' },
+    period: { fr: '2026', en: '2026' },
+    team: { fr: 'Individuel', en: 'Individual' },
+    title: { fr: 'MES : suivi de production en temps réel', en: 'MES: real-time production tracking' },
+    summary: {
+      fr: 'Carte d’acquisition Arduino et interface WinDev : arrêts avec MTTR et MTBF, production conforme et non conforme, consommations. Projet noté 19/20.',
+      en: 'Arduino acquisition board and WinDev interface: stoppages with MTTR and MTBF, conforming and non-conforming output, consumption. Graded 19/20.',
+    },
+    tech: ['WinDev', 'Arduino', 'MTTR / MTBF'],
+    thumb: '/mes1.png',
+    thumbAlt: { fr: 'Interface du MES', en: 'MES interface' },
+    thumbPosition: 'top',
+    context: {
+      fr: 'Un MES capte ce qui se passe sur la ligne et le transforme en indicateurs exploitables, entre l’atelier et le pilotage.',
+      en: 'A MES captures what happens on the line and turns it into usable indicators, between the shop floor and management.',
+    },
+    work: {
+      fr: [
+        'Acquisition : une carte Arduino lit les capteurs (niveau de matière première, température) ainsi que les signaux de production et d’arrêt.',
+        'Logiciel : interface MES et base de données sous WinDev, avec le suivi des arrêts (type, date, heure) et le calcul du MTTR et du MTBF, la production journalière conforme, non conforme et totale, et les consommations.',
+      ],
+      en: [
+        'Acquisition: an Arduino board reads the sensors (raw-material level, temperature) and the production and stoppage signals.',
+        'Software: MES interface and database in WinDev, with stoppage tracking (type, date, time) and MTTR and MTBF computation, daily conforming, non-conforming and total output, and consumption.',
+      ],
+    },
+    role: { fr: 'Projet réalisé seule, de la carte d’acquisition à l’interface.', en: 'Built on my own, from the acquisition board to the interface.' },
+    results: {
+      fr: ['Système complet qui acquiert les données en temps réel et restitue les indicateurs.', 'Projet noté 19/20.'],
+      en: ['A complete system that acquires data in real time and reports the indicators.', 'Graded 19/20.'],
+    },
+    learned: {
+      fr: 'Passer des formules de fiabilité à un calcul juste du MTBF et du MTTR à partir de vraies données d’arrêt.',
+      en: 'Going from reliability formulas to a correct MTBF and MTTR computation based on real stoppage data.',
+    },
+    media: [
+      { type: 'image', src: '/mes1.png', width: 1107, height: 1008, alt: { fr: 'Interface MES : capteurs, température, MTBF et MTTR', en: 'MES interface: sensors, temperature, MTBF and MTTR' }, caption: { fr: 'Vue de supervision.', en: 'Supervision view.' } },
+      { type: 'image', src: '/MES2.png', width: 1915, height: 946, alt: { fr: 'Tableau de suivi dans l’interface WinDev', en: 'Tracking table in the WinDev interface' }, caption: { fr: 'Suivi des arrêts.', en: 'Stoppage tracking.' } },
+      { type: 'image', src: '/MES3.png', width: 1913, height: 945, alt: { fr: 'Liste des arrêts dans l’interface WinDev', en: 'Stoppage list in the WinDev interface' }, caption: { fr: 'Historique.', en: 'History.' } },
+      { type: 'image', src: '/mes4.png', width: 1917, height: 951, alt: { fr: 'Tableau de production dans l’interface WinDev', en: 'Production table in the WinDev interface' }, caption: { fr: 'Production journalière.', en: 'Daily output.' } },
+    ],
+  },
+  {
+    id: 'reservoir-iot',
+    code: 'P-12',
     disciplines: ['elec', 'soft'],
     kind: { fr: 'Projet académique · ESPRIT', en: 'Academic project · ESPRIT' },
     period: { fr: '2026', en: '2026' },
@@ -1024,51 +1135,8 @@ export const projects: Project[] = fixFr([
     },
   },
   {
-    id: 'pick-place',
-    code: 'P-10',
-    disciplines: ['elec'],
-    kind: { fr: 'Projet académique · ESPRIT', en: 'Academic project · ESPRIT' },
-    period: { fr: '2024', en: '2024' },
-    team: { fr: 'Équipe de 5', en: 'Team of 5' },
-    title: { fr: 'Pick & Place automatisé sur S7-1200', en: 'Automated pick & place on an S7-1200' },
-    summary: {
-      fr: 'Empilage automatique de caisses modélisé en GRAFCET, programmé en Ladder et validé en simulation 3D sous Factory I/O.',
-      en: 'Automatic crate stacking modeled in GRAFCET, programmed in Ladder and validated in 3D simulation with Factory I/O.',
-    },
-    tech: ['S7-1200', 'GRAFCET', 'Ladder', 'Factory I/O'],
-    schematic: 'gantry',
-    context: {
-      fr: 'Automatiser une opération de pick & place : empiler des caisses du bas vers le haut sans intervention, et valider le programme automate en simulation avant tout matériel.',
-      en: 'Automating a pick & place operation: stacking crates bottom to top with no intervention, and validating the PLC program in simulation before any hardware.',
-    },
-    work: {
-      fr: [
-        'Modélisation du fonctionnement en GRAFCET, puis traduction en Ladder pour l’automate Siemens S7-1200.',
-        'Gestion de l’empilage avec deux compteurs, horizontal et vertical, qui suivent la position de chaque caisse et déclenchent l’étape suivante.',
-        'Validation sous Factory I/O, qui reproduit l’usine en 3D.',
-      ],
-      en: [
-        'Operation modeled in GRAFCET, then translated into Ladder for the Siemens S7-1200 PLC.',
-        'Stacking managed with two counters, horizontal and vertical, that track each crate’s position and trigger the next step.',
-        'Validation in Factory I/O, which recreates the plant in 3D.',
-      ],
-    },
-    role: {
-      fr: 'Travail en équipe de 5 : modélisation GRAFCET et programmation Ladder de l’empilage.',
-      en: 'Team of 5: GRAFCET modeling and Ladder programming of the stacking.',
-    },
-    results: {
-      fr: ['Cycle automatique complet en simulation : caisses empilées de façon fiable, du bas vers le haut.'],
-      en: ['Full automatic cycle in simulation: crates stacked reliably, bottom to top.'],
-    },
-    learned: {
-      fr: 'Enchaîner les étapes au bon moment, et mesurer l’intérêt de la simulation pour valider un programme automate avant le terrain.',
-      en: 'Chaining steps at the right moment, and seeing the value of simulation to validate a PLC program before going on site.',
-    },
-  },
-  {
     id: 'stm32',
-    code: 'P-11',
+    code: 'P-13',
     disciplines: ['elec'],
     kind: { fr: 'Projet académique · ESPRIT', en: 'Academic project · ESPRIT' },
     period: { fr: '2024', en: '2024' },
@@ -1104,111 +1172,8 @@ export const projects: Project[] = fixFr([
     },
   },
   {
-    id: 'bras-6-axes',
-    code: 'P-12',
-    disciplines: ['mech', 'elec'],
-    kind: { fr: 'Projet académique', en: 'Academic project' },
-    period: { fr: '2024', en: '2024' },
-    team: { fr: 'Individuel', en: 'Individual' },
-    title: { fr: 'Bras robotisé 6 axes : gravure sur bois', en: '6-axis robotic arm: wood engraving' },
-    summary: {
-      fr: 'Conception sous CATIA V5 de la pièce et de son support, puis programmation sous RT ToolBox des trajectoires qui gravent le motif « MECA ».',
-      en: 'Part and fixture designed in CATIA V5, then RT ToolBox toolpaths programmed to engrave the “MECA” pattern.',
-    },
-    tech: ['CATIA V5', 'RT ToolBox', 'Robot 6 axes'],
-    thumb: '/rttoolbox.png',
-    thumbAlt: { fr: 'Simulation du bras robotisé sous RT ToolBox', en: 'Robotic arm simulation in RT ToolBox' },
-    context: {
-      fr: 'Projet libre dont j’ai choisi le sujet : prendre en main un bras robotisé à 6 axes via son logiciel de programmation et lui faire réaliser une gravure. L’enjeu : passer d’un motif dessiné sur ordinateur à un mouvement précis exécuté par le robot.',
-      en: 'An open project whose topic I chose: getting to grips with a 6-axis robotic arm through its programming software and having it engrave a pattern. The challenge: going from a pattern drawn on a computer to a precise motion executed by the robot.',
-    },
-    work: {
-      fr: [
-        'Conception sous CATIA V5 de la pièce à graver, portant le motif « MECA », et du support monté sur le bras.',
-        'Programmation du bras 6 axes sous RT ToolBox : définition des trajectoires pour suivre fidèlement le tracé du motif.',
-      ],
-      en: [
-        'CATIA V5 design of the part to engrave, bearing the “MECA” pattern, and of the fixture mounted on the arm.',
-        'Programming the 6-axis arm in RT ToolBox: defining toolpaths that faithfully follow the pattern.',
-      ],
-    },
-    results: {
-      fr: ['Un programme fonctionnel qui fait suivre et graver le motif au bras, du modèle CAO jusqu’au mouvement du robot.'],
-      en: ['A working program that makes the arm follow and engrave the pattern, from the CAD model to the robot’s motion.'],
-    },
-    learned: {
-      fr: 'Programmer un robot industriel : définir des trajectoires propres et sûres, et faire en sorte qu’un motif dessiné en CAO se traduise fidèlement en mouvement.',
-      en: 'Programming an industrial robot: defining clean, safe toolpaths and making a CAD pattern translate faithfully into motion.',
-    },
-    media: [
-      { type: 'image', src: '/rttoolbox.png', width: 822, height: 521, alt: { fr: 'Bras robotisé gravant le motif MECA dans la simulation RT ToolBox', en: 'Robotic arm engraving the MECA pattern in the RT ToolBox simulation' }, caption: { fr: 'Trajectoire de gravure simulée sous RT ToolBox.', en: 'Engraving toolpath simulated in RT ToolBox.' } },
-    ],
-  },
-  {
-    id: 'suiveur-ligne',
-    code: 'P-13',
-    disciplines: ['mech', 'elec'],
-    kind: { fr: 'Projet académique', en: 'Academic project' },
-    title: { fr: 'Robot suiveur de ligne, anti-obstacles et parking', en: 'Line-following, obstacle-avoiding, self-parking robot' },
-    summary: {
-      fr: 'Robot mobile autonome qui suit une ligne, évite les obstacles et se gare seul, grâce à des capteurs infrarouges et à ultrasons.',
-      en: 'Autonomous mobile robot that follows a line, avoids obstacles and parks itself, using infrared and ultrasonic sensors.',
-    },
-    tech: ['Arduino', 'SolidWorks', 'Capteurs IR', 'Ultrasons', 'Robotique mobile'],
-    schematic: 'line-follower',
-    role: {
-      fr: 'Conception mécanique sous SolidWorks, électronique et programmation des comportements sous Arduino.',
-      en: 'Mechanical design in SolidWorks, electronics and behavior programming on Arduino.',
-    },
-    learned: {
-      fr: 'Robotique mobile, asservissement par capteurs et logique de commande embarquée.',
-      en: 'Mobile robotics, sensor-based control and embedded control logic.',
-    },
-  },
-  {
-    id: 'photovoltaique',
-    code: 'P-14',
-    disciplines: ['elec'],
-    kind: { fr: 'Atelier · ESPRIT', en: 'Workshop · ESPRIT' },
-    period: { fr: '2026', en: '2026' },
-    team: { fr: 'Individuel', en: 'Individual' },
-    title: { fr: 'Dimensionnement photovoltaïque', en: 'Photovoltaic system sizing' },
-    summary: {
-      fr: 'Deux installations dimensionnées sous PVSyst, résidentielle et pompage solaire, du choix des composants au calcul des sections de câbles.',
-      en: 'Two installations sized in PVSyst, residential and solar pumping, from component selection to cable cross-section calculation.',
-    },
-    tech: ['PVSyst'],
-    schematic: 'solar',
-    context: {
-      fr: 'Une installation mal dimensionnée gaspille de l’énergie ou coûte inutilement cher. Objectif : dimensionner correctement deux installations et valider leurs performances par simulation.',
-      en: 'A poorly sized installation wastes energy or costs more than it should. Goal: size two installations correctly and validate their performance by simulation.',
-    },
-    work: {
-      fr: [
-        'Dimensionnement d’une installation résidentielle, puis d’un système de pompage solaire.',
-        'Choix des panneaux et des équipements selon les besoins.',
-        'Calcul des sections de câbles selon les normes.',
-        'Simulation des performances sous PVSyst pour valider les choix.',
-      ],
-      en: [
-        'Sizing a residential installation, then a solar pumping system.',
-        'Selecting panels and equipment to match the needs.',
-        'Computing cable cross-sections to standards.',
-        'Simulating performance in PVSyst to validate the choices.',
-      ],
-    },
-    results: {
-      fr: ['Deux installations correctement dimensionnées, câbles calculés selon les normes, performances confirmées par la simulation.'],
-      en: ['Two correctly sized installations, cables computed to standards, performance confirmed by simulation.'],
-    },
-    learned: {
-      fr: 'Le photovoltaïque était un domaine nouveau pour moi : chaque choix découle d’un calcul et d’une norme, jamais d’une approximation.',
-      en: 'Photovoltaics was a new field for me: every choice follows from a calculation and a standard, never an approximation.',
-    },
-  },
-  {
     id: 'erp-sap',
-    code: 'P-15',
+    code: 'P-14',
     disciplines: ['soft'],
     kind: { fr: 'Projet académique · ESPRIT', en: 'Academic project · ESPRIT' },
     period: { fr: '2026', en: '2026' },
@@ -1251,7 +1216,7 @@ export const projects: Project[] = fixFr([
   },
   {
     id: 'gmao',
-    code: 'P-16',
+    code: 'P-15',
     disciplines: ['soft'],
     kind: { fr: 'Projet académique · ISET Nabeul', en: 'Academic project · ISET Nabeul' },
     period: { fr: '2022', en: '2022' },
@@ -1280,6 +1245,47 @@ export const projects: Project[] = fixFr([
     },
   },
   {
+    id: 'photovoltaique',
+    code: 'P-16',
+    disciplines: ['elec'],
+    kind: { fr: 'Atelier · ESPRIT', en: 'Workshop · ESPRIT' },
+    period: { fr: '2026', en: '2026' },
+    team: { fr: 'Individuel', en: 'Individual' },
+    title: { fr: 'Dimensionnement photovoltaïque', en: 'Photovoltaic system sizing' },
+    summary: {
+      fr: 'Deux installations dimensionnées sous PVSyst, résidentielle et pompage solaire, du choix des composants au calcul des sections de câbles.',
+      en: 'Two installations sized in PVSyst, residential and solar pumping, from component selection to cable cross-section calculation.',
+    },
+    tech: ['PVSyst'],
+    schematic: 'solar',
+    context: {
+      fr: 'Une installation mal dimensionnée gaspille de l’énergie ou coûte inutilement cher. Objectif : dimensionner correctement deux installations et valider leurs performances par simulation.',
+      en: 'A poorly sized installation wastes energy or costs more than it should. Goal: size two installations correctly and validate their performance by simulation.',
+    },
+    work: {
+      fr: [
+        'Dimensionnement d’une installation résidentielle, puis d’un système de pompage solaire.',
+        'Choix des panneaux et des équipements selon les besoins.',
+        'Calcul des sections de câbles selon les normes.',
+        'Simulation des performances sous PVSyst pour valider les choix.',
+      ],
+      en: [
+        'Sizing a residential installation, then a solar pumping system.',
+        'Selecting panels and equipment to match the needs.',
+        'Computing cable cross-sections to standards.',
+        'Simulating performance in PVSyst to validate the choices.',
+      ],
+    },
+    results: {
+      fr: ['Deux installations correctement dimensionnées, câbles calculés selon les normes, performances confirmées par la simulation.'],
+      en: ['Two correctly sized installations, cables computed to standards, performance confirmed by simulation.'],
+    },
+    learned: {
+      fr: 'Le photovoltaïque était un domaine nouveau pour moi : chaque choix découle d’un calcul et d’une norme, jamais d’une approximation.',
+      en: 'Photovoltaics was a new field for me: every choice follows from a calculation and a standard, never an approximation.',
+    },
+  },
+  {
     id: 'wewire',
     code: 'P-17',
     disciplines: ['mech'],
@@ -1294,6 +1300,24 @@ export const projects: Project[] = fixFr([
     schematic: 'lean',
   },
 ] as Project[])
+
+/** Planche de conception : aperçu CAO en tête de la section Projets. */
+export interface DesignSheet {
+  src: string
+  /** 'cover' remplit le cadre ; 'contain' montre l'image entière sur fond blanc */
+  fit: 'cover' | 'contain'
+  title: L
+  detail: L
+  href: string
+}
+export const designSheets: DesignSheet[] = fixFr([
+  { src: '/conception/csm-gias-systeme.jpg', fit: 'contain', title: { fr: 'Système de chargement sur convoyeur', en: 'Conveyor loading system' }, detail: { fr: 'SolidWorks · CSM-GIAS', en: 'SolidWorks · CSM-GIAS' }, href: '#p-csm-gias' },
+  { src: '/conception/gd-poste-finition.jpg', fit: 'contain', title: { fr: 'Poste de finition', en: 'Finishing workstation' }, detail: { fr: 'SolidWorks · GD Tunisie', en: 'SolidWorks · GD Tunisie' }, href: '#p-gd-tunisie' },
+  { src: '/rttoolbox.png', fit: 'cover', title: { fr: 'Pièce et support pour bras 6 axes', en: 'Part and fixture for a 6-axis arm' }, detail: { fr: 'CATIA V5 · RT ToolBox', en: 'CATIA V5 · RT ToolBox' }, href: '#p-bras-6-axes' },
+  { src: '/conception/matech-armoire-3d.jpg', fit: 'contain', title: { fr: 'Armoire de banc didactique', en: 'Teaching bench cabinet' }, detail: { fr: 'SolidWorks · MATECH', en: 'SolidWorks · MATECH' }, href: '#case-genarino' },
+  { src: '/conception/matech-armoire-plan.jpg', fit: 'contain', title: { fr: 'Mise en plan cotée de l’armoire', en: 'Dimensioned drawing of the cabinet' }, detail: { fr: 'SolidWorks · MATECH', en: 'SolidWorks · MATECH' }, href: '#case-genarino' },
+  { src: '/conception/tuniaos-boitier-3d.jpg', fit: 'contain', title: { fr: 'Boîtier de commande', en: 'Control box' }, detail: { fr: 'SolidWorks · TUNIAOS', en: 'SolidWorks · TUNIAOS' }, href: '#case-tuniaos' },
+] as DesignSheet[])
 
 /* ------------------------------------------------------------------ */
 /* COMPÉTENCES (groupes et libellés du CV)                              */
@@ -1319,6 +1343,23 @@ const s = (fr: string, en?: string, match?: string[], refs?: string[]): SkillIte
 
 export const skillGroups: SkillGroup[] = fixFr([
   {
+    id: 'cad',
+    title: { fr: 'Conception mécanique & CAO', en: 'Mechanical design & CAD' },
+    disciplines: ['mech'],
+    items: [
+      s('SolidWorks'),
+      s('CATIA V5'),
+      s('Pièces et assemblages 3D', '3D parts and assemblies'),
+      s('Mise en plan', 'Technical drawings'),
+      s('Tôlerie', 'Sheet metal'),
+      s('Simulation par éléments finis', 'Finite element simulation'),
+      s('HyperMesh'),
+      s('Prototypage', 'Prototyping'),
+      s('Dossiers de fabrication', 'Manufacturing files', ['Dossier de fabrication']),
+      s('Blender'),
+    ],
+  },
+  {
     id: 'automation',
     title: { fr: 'Automatisation & contrôle-commande', en: 'Automation & control systems' },
     disciplines: ['elec'],
@@ -1333,6 +1374,40 @@ export const skillGroups: SkillGroup[] = fixFr([
       s('RFID'),
       s('SINAMICS S210'),
       s('Factory I/O'),
+    ],
+  },
+  {
+    id: 'ar-robotics',
+    title: { fr: 'Réalité augmentée & robotique', en: 'Augmented reality & robotics' },
+    disciplines: ['soft', 'elec'],
+    items: [
+      s('Unity'),
+      s('Vuforia'),
+      s('C#'),
+      s('Bras robotisé 6 axes', '6-axis robotic arm', ['Robot 6 axes']),
+      s('RT ToolBox'),
+      s('Robotique mobile autonome', 'Autonomous mobile robotics', ['Robotique mobile']),
+    ],
+  },
+  {
+    id: 'industrial',
+    title: { fr: 'Génie industriel & qualité', en: 'Industrial engineering & quality' },
+    disciplines: [],
+    items: [
+      s('Analyse fonctionnelle', 'Functional analysis'),
+      s('Lean Manufacturing'),
+      s('Lean Six Sigma/DMAIC'),
+      s('AMDEC', 'FMEA (AMDEC)'),
+      s('SMED'),
+      s('VSM'),
+      s('5S'),
+      s('PDCA'),
+      s('MTTR/MTBF', undefined, ['MTTR / MTBF']),
+      s('GMAO', 'CMMS (GMAO)', ['GMAO']),
+      s('MES', undefined, [], ['mes']),
+      s('SAP S/4HANA (MM, PP, EAM)', undefined, ['SAP S/4HANA']),
+      s('Odoo'),
+      s('ISO 45001 et ISO 14001', 'ISO 45001 and ISO 14001'),
     ],
   },
   {
@@ -1368,53 +1443,6 @@ export const skillGroups: SkillGroup[] = fixFr([
       s('Jumeau numérique', 'Digital twin', [], ['tuniaos']),
       s('PHM/RUL'),
       s('CRISP-DM'),
-    ],
-  },
-  {
-    id: 'cad',
-    title: { fr: 'Conception mécanique & CAO', en: 'Mechanical design & CAD' },
-    disciplines: ['mech'],
-    items: [
-      s('SolidWorks'),
-      s('CATIA V5'),
-      s('Blender'),
-      s('Conception 3D', '3D design'),
-      s('Simulation par éléments finis', 'Finite element simulation'),
-      s('Prototypage', 'Prototyping'),
-      s('Dossiers de fabrication', 'Manufacturing files', ['Dossier de fabrication']),
-    ],
-  },
-  {
-    id: 'ar-robotics',
-    title: { fr: 'Réalité augmentée & robotique', en: 'Augmented reality & robotics' },
-    disciplines: ['soft', 'elec'],
-    items: [
-      s('Unity'),
-      s('Vuforia'),
-      s('C#'),
-      s('Bras robotisé 6 axes', '6-axis robotic arm', ['Robot 6 axes']),
-      s('RT ToolBox'),
-      s('Robotique mobile autonome', 'Autonomous mobile robotics', ['Robotique mobile']),
-    ],
-  },
-  {
-    id: 'industrial',
-    title: { fr: 'Génie industriel & qualité', en: 'Industrial engineering & quality' },
-    disciplines: [],
-    items: [
-      s('Lean Manufacturing'),
-      s('Lean Six Sigma/DMAIC'),
-      s('AMDEC', 'FMEA (AMDEC)'),
-      s('SMED'),
-      s('VSM'),
-      s('5S'),
-      s('PDCA'),
-      s('MTTR/MTBF', undefined, ['MTTR / MTBF']),
-      s('GMAO', 'CMMS (GMAO)', ['GMAO']),
-      s('MES', undefined, [], ['mes']),
-      s('SAP S/4HANA (MM, PP, EAM)', undefined, ['SAP S/4HANA']),
-      s('Odoo'),
-      s('ISO 45001 et ISO 14001', 'ISO 45001 and ISO 14001'),
     ],
   },
 ] as SkillGroup[])

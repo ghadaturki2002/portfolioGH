@@ -935,8 +935,48 @@ export const projects: Project[] = fixFr([
     ],
   },
   {
-    id: 'siemens',
+    id: 'siege-auto',
     code: 'P-08',
+    disciplines: ['mech'],
+    kind: { fr: 'Projet personnel', en: 'Personal project' },
+    period: { fr: 'Décembre 2026', en: 'December 2026' },
+    title: { fr: 'Siège avant automobile', en: 'Car front seat' },
+    summary: {
+      fr: 'Étude 3D d’un siège avant sous SolidWorks, modélisée avec l’aide d’un assistant de CAO par IA : armature, glissières, inclinaison du dossier, mousses et housses.',
+      en: '3D study of a car front seat in SolidWorks, modeled with the help of an AI CAD assistant: frame, rails, reclining backrest, foams and covers.',
+    },
+    tech: ['SolidWorks', 'CAO assistée par IA'],
+    thumb: '/media/siege-automobile.jpg',
+    thumbAlt: { fr: 'Modèle 3D du siège avant assemblé', en: '3D model of the assembled front seat' },
+    work: {
+      fr: [
+        'Armature métallique : glissières, cadre de l’assise, dossier avec articulations et appui-tête.',
+        'Mousses et housses ajoutées sur l’armature.',
+        'Assemblage avec dossier inclinable, vue éclatée et animation.',
+      ],
+      en: [
+        'Metal frame: rails, seat cushion frame, backrest with recliners, and headrest.',
+        'Foams and covers added on top of the frame.',
+        'Assembly with a reclining backrest, exploded view and animation.',
+      ],
+    },
+    results: {
+      fr: ['Étude de forme et d’assemblage, sans calcul de structure ni prototype.'],
+      en: ['Shape and assembly study, with no structural analysis or prototype.'],
+    },
+    role: {
+      fr: 'Choix du sujet et de l’architecture, contrôle du modèle et demandes de correction. La modélisation a été réalisée avec un assistant de CAO par IA.',
+      en: 'Choice of subject and architecture, model checks and correction requests. The modeling was done with an AI CAD assistant.',
+    },
+    media: [
+      { type: 'video', src: '/videos/siege-automobile.mp4', poster: '/media/siege-automobile.jpg', width: 960, height: 540, duration: { fr: '44 s', en: '44 s' }, caption: { fr: 'Inclinaison du dossier, vue éclatée et vues du siège.', en: 'Reclining backrest, exploded view and views of the seat.' } },
+      { type: 'image', src: '/conception/siege-eclate.jpg', width: 580, height: 460, alt: { fr: 'Vue éclatée du siège : armature, mousses et housses', en: 'Exploded view of the seat: frame, foams and covers' }, caption: { fr: 'Vue éclatée : armature, mousses et housses.', en: 'Exploded view: frame, foams and covers.' } },
+      { type: 'image', src: '/conception/siege-assemblage.jpg', width: 480, height: 480, alt: { fr: 'Siège avant assemblé', en: 'Assembled front seat' }, caption: { fr: 'Siège assemblé.', en: 'Assembled seat.' } },
+    ],
+  },
+  {
+    id: 'siemens',
+    code: 'P-09',
     disciplines: ['elec'],
     kind: { fr: 'Projet académique · ESPRIT', en: 'Academic project · ESPRIT' },
     period: { fr: '2025', en: '2025' },
@@ -981,7 +1021,7 @@ export const projects: Project[] = fixFr([
   },
   {
     id: 'pick-place',
-    code: 'P-09',
+    code: 'P-10',
     disciplines: ['elec'],
     kind: { fr: 'Projet académique · ESPRIT', en: 'Academic project · ESPRIT' },
     period: { fr: '2024', en: '2024' },
@@ -1024,7 +1064,7 @@ export const projects: Project[] = fixFr([
   },
   {
     id: 'suiveur-ligne',
-    code: 'P-10',
+    code: 'P-11',
     disciplines: ['mech', 'elec'],
     kind: { fr: 'Projet académique', en: 'Academic project' },
     title: { fr: 'Robot suiveur de ligne, anti-obstacles et parking', en: 'Line-following, obstacle-avoiding, self-parking robot' },
@@ -1045,7 +1085,7 @@ export const projects: Project[] = fixFr([
   },
   {
     id: 'mes',
-    code: 'P-11',
+    code: 'P-12',
     disciplines: ['elec', 'soft'],
     kind: { fr: 'Projet académique · ESPRIT', en: 'Academic project · ESPRIT' },
     period: { fr: '2026', en: '2026' },
@@ -1091,7 +1131,7 @@ export const projects: Project[] = fixFr([
   },
   {
     id: 'reservoir-iot',
-    code: 'P-12',
+    code: 'P-13',
     disciplines: ['elec', 'soft'],
     kind: { fr: 'Projet académique · ESPRIT', en: 'Academic project · ESPRIT' },
     period: { fr: '2026', en: '2026' },
@@ -1136,7 +1176,7 @@ export const projects: Project[] = fixFr([
   },
   {
     id: 'stm32',
-    code: 'P-13',
+    code: 'P-14',
     disciplines: ['elec'],
     kind: { fr: 'Projet académique · ESPRIT', en: 'Academic project · ESPRIT' },
     period: { fr: '2024', en: '2024' },
@@ -1173,7 +1213,7 @@ export const projects: Project[] = fixFr([
   },
   {
     id: 'erp-sap',
-    code: 'P-14',
+    code: 'P-15',
     disciplines: ['soft'],
     kind: { fr: 'Projet académique · ESPRIT', en: 'Academic project · ESPRIT' },
     period: { fr: '2026', en: '2026' },
@@ -1216,7 +1256,7 @@ export const projects: Project[] = fixFr([
   },
   {
     id: 'gmao',
-    code: 'P-15',
+    code: 'P-16',
     disciplines: ['soft'],
     kind: { fr: 'Projet académique · ISET Nabeul', en: 'Academic project · ISET Nabeul' },
     period: { fr: '2022', en: '2022' },
@@ -1246,7 +1286,7 @@ export const projects: Project[] = fixFr([
   },
   {
     id: 'photovoltaique',
-    code: 'P-16',
+    code: 'P-17',
     disciplines: ['elec'],
     kind: { fr: 'Atelier · ESPRIT', en: 'Workshop · ESPRIT' },
     period: { fr: '2026', en: '2026' },
@@ -1287,7 +1327,7 @@ export const projects: Project[] = fixFr([
   },
   {
     id: 'wewire',
-    code: 'P-17',
+    code: 'P-18',
     disciplines: ['mech'],
     kind: { fr: 'Stage d’initiation · WEWIRE', en: 'Introductory internship · WEWIRE' },
     period: { fr: 'Juillet 2021', en: 'July 2021' },
